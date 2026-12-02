@@ -1,0 +1,2958 @@
+[
+ {
+  "n": 1,
+  "t": "reno",
+  "name": "שיפוץ דירה — משפחת לוי, הרצליה",
+  "anchor": "C",
+  "day": 9,
+  "open": {
+   "C": 3
+  },
+  "stage": "ממתינים לבחירות הלקוח: האישור על האריחים מתעכב, וההזמנה חסומה",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-11-19",
+    "due": "2026-11-19",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "סיור מדידה ותוכנית עבודה",
+    "section": "הכנה ואישורים",
+    "start": "2026-11-20",
+    "due": "2026-11-22",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הלקוח בחר אריחים וכלים סניטריים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-23",
+    "due": "2026-12-05",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "D",
+    "name": "הזמנת אריחים (אספקה כ-3 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-12-06",
+    "due": "2026-12-26",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 38000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "E",
+    "name": "הלקוח אישר את תכנון המטבח",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-23",
+    "due": "2026-12-02",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "F",
+    "name": "הזמנת מטבח (ייצור כ-5 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-12-03",
+    "due": "2027-01-06",
+    "deps": [
+     "E"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 65000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "G",
+    "name": "הזמנת דלתות פנים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-12-06",
+    "due": "2027-01-02",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "נגר",
+    "cost": 18000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "H",
+    "name": "הריסה ופינוי פסולת",
+    "section": "הריסה ושלד",
+    "start": "2026-11-23",
+    "due": "2026-11-27",
+    "deps": [
+     "A",
+     "B"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 12000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "בנייה: קירות ופתחים",
+    "section": "הריסה ושלד",
+    "start": "2026-11-28",
+    "due": "2026-12-03",
+    "deps": [
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 16000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "J",
+    "name": "ביקורת שלד",
+    "section": "הריסה ושלד",
+    "start": "2026-12-04",
+    "due": "2026-12-04",
+    "deps": [
+     "I"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "K",
+    "name": "תשלום 2 — השלד הושלם",
+    "section": "הריסה ושלד",
+    "start": "2026-12-05",
+    "due": "2026-12-05",
+    "deps": [
+     "J"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "אינסטלציה",
+    "section": "תשתיות",
+    "start": "2026-12-05",
+    "due": "2026-12-10",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 22000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "חשמל",
+    "section": "תשתיות",
+    "start": "2026-12-05",
+    "due": "2026-12-10",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 24000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "N",
+    "name": "משקופים",
+    "section": "תשתיות",
+    "start": "2026-12-05",
+    "due": "2026-12-07",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 6000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "O",
+    "name": "ביקורת תשתיות ובדיקת לחץ",
+    "section": "תשתיות",
+    "start": "2026-12-11",
+    "due": "2026-12-11",
+    "deps": [
+     "L",
+     "M",
+     "N"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "P",
+    "name": "טיח",
+    "section": "גמרים",
+    "start": "2026-12-12",
+    "due": "2026-12-19",
+    "deps": [
+     "O"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "טייח",
+    "cost": 19000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Q",
+    "name": "ריצוף",
+    "section": "גמרים",
+    "start": "2026-12-27",
+    "due": "2027-01-03",
+    "deps": [
+     "O",
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 21000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "R",
+    "name": "חיפוי קרמיקה",
+    "section": "גמרים",
+    "start": "2027-01-04",
+    "due": "2027-01-09",
+    "deps": [
+     "Q"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 14000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "S",
+    "name": "התקנת מטבח",
+    "section": "גמרים",
+    "start": "2027-01-10",
+    "due": "2027-01-13",
+    "deps": [
+     "R",
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "T",
+    "name": "צבע — שכבות ראשונות",
+    "section": "גמרים",
+    "start": "2027-01-10",
+    "due": "2027-01-14",
+    "deps": [
+     "P",
+     "R"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 9000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "U",
+    "name": "התקנת כנפי דלתות",
+    "section": "גמרים",
+    "start": "2027-01-15",
+    "due": "2027-01-16",
+    "deps": [
+     "T",
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "V",
+    "name": "התקנת כלים סניטריים",
+    "section": "גמרים",
+    "start": "2027-01-15",
+    "due": "2027-01-16",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 4000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "W",
+    "name": "התקנת גופי תאורה",
+    "section": "גמרים",
+    "start": "2027-01-15",
+    "due": "2027-01-16",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "X",
+    "name": "צבע גמר ותיקונים",
+    "section": "גמרים",
+    "start": "2027-01-17",
+    "due": "2027-01-19",
+    "deps": [
+     "U",
+     "V",
+     "W",
+     "S"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 5000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Y",
+    "name": "ביקורת מסירה עם הלקוח",
+    "section": "מסירה",
+    "start": "2027-01-20",
+    "due": "2027-01-20",
+    "deps": [
+     "X"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Z",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2027-01-21",
+    "due": "2027-01-21",
+    "deps": [
+     "Y"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "ZZ",
+    "name": "תקופת בדק — 30 יום",
+    "section": "מסירה",
+    "start": "2027-01-22",
+    "due": "2027-02-20",
+    "deps": [
+     "Z"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-11-19",
+  "due_on": "2027-02-20"
+ },
+ {
+  "n": 2,
+  "t": "reno",
+  "name": "שיפוץ דירה — שירה ודניאל כהן, רמת גן",
+  "anchor": "L",
+  "day": 3,
+  "open": {},
+  "stage": "תשתיות במקביל: אינסטלציה, חשמל ומשקופים",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-11-13",
+    "due": "2026-11-13",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "סיור מדידה ותוכנית עבודה",
+    "section": "הכנה ואישורים",
+    "start": "2026-11-14",
+    "due": "2026-11-16",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הלקוח בחר אריחים וכלים סניטריים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-17",
+    "due": "2026-11-23",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "הזמנת אריחים (אספקה כ-3 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-24",
+    "due": "2026-12-14",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 38000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "E",
+    "name": "הלקוח אישר את תכנון המטבח",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-17",
+    "due": "2026-11-26",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "הזמנת מטבח (ייצור כ-5 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-27",
+    "due": "2026-12-31",
+    "deps": [
+     "E"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 65000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "G",
+    "name": "הזמנת דלתות פנים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-11-24",
+    "due": "2026-12-21",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "נגר",
+    "cost": 18000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "H",
+    "name": "הריסה ופינוי פסולת",
+    "section": "הריסה ושלד",
+    "start": "2026-11-17",
+    "due": "2026-11-21",
+    "deps": [
+     "A",
+     "B"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 12000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "בנייה: קירות ופתחים",
+    "section": "הריסה ושלד",
+    "start": "2026-11-22",
+    "due": "2026-11-27",
+    "deps": [
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 16000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "ביקורת שלד",
+    "section": "הריסה ושלד",
+    "start": "2026-11-28",
+    "due": "2026-11-28",
+    "deps": [
+     "I"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "תשלום 2 — השלד הושלם",
+    "section": "הריסה ושלד",
+    "start": "2026-11-29",
+    "due": "2026-11-29",
+    "deps": [
+     "J"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "L",
+    "name": "אינסטלציה",
+    "section": "תשתיות",
+    "start": "2026-11-29",
+    "due": "2026-12-04",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 22000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "חשמל",
+    "section": "תשתיות",
+    "start": "2026-11-29",
+    "due": "2026-12-04",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 24000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "N",
+    "name": "משקופים",
+    "section": "תשתיות",
+    "start": "2026-11-29",
+    "due": "2026-12-01",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 6000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "O",
+    "name": "ביקורת תשתיות ובדיקת לחץ",
+    "section": "תשתיות",
+    "start": "2026-12-05",
+    "due": "2026-12-05",
+    "deps": [
+     "L",
+     "M",
+     "N"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "P",
+    "name": "טיח",
+    "section": "גמרים",
+    "start": "2026-12-06",
+    "due": "2026-12-13",
+    "deps": [
+     "O"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "טייח",
+    "cost": 19000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Q",
+    "name": "ריצוף",
+    "section": "גמרים",
+    "start": "2026-12-15",
+    "due": "2026-12-22",
+    "deps": [
+     "O",
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 21000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "R",
+    "name": "חיפוי קרמיקה",
+    "section": "גמרים",
+    "start": "2026-12-23",
+    "due": "2026-12-28",
+    "deps": [
+     "Q"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 14000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "S",
+    "name": "התקנת מטבח",
+    "section": "גמרים",
+    "start": "2027-01-01",
+    "due": "2027-01-04",
+    "deps": [
+     "R",
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "T",
+    "name": "צבע — שכבות ראשונות",
+    "section": "גמרים",
+    "start": "2026-12-29",
+    "due": "2027-01-02",
+    "deps": [
+     "P",
+     "R"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 9000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "U",
+    "name": "התקנת כנפי דלתות",
+    "section": "גמרים",
+    "start": "2027-01-03",
+    "due": "2027-01-04",
+    "deps": [
+     "T",
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "V",
+    "name": "התקנת כלים סניטריים",
+    "section": "גמרים",
+    "start": "2027-01-03",
+    "due": "2027-01-04",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 4000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "W",
+    "name": "התקנת גופי תאורה",
+    "section": "גמרים",
+    "start": "2027-01-03",
+    "due": "2027-01-04",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "X",
+    "name": "צבע גמר ותיקונים",
+    "section": "גמרים",
+    "start": "2027-01-05",
+    "due": "2027-01-07",
+    "deps": [
+     "U",
+     "V",
+     "W",
+     "S"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 5000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Y",
+    "name": "ביקורת מסירה עם הלקוח",
+    "section": "מסירה",
+    "start": "2027-01-08",
+    "due": "2027-01-08",
+    "deps": [
+     "X"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Z",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2027-01-09",
+    "due": "2027-01-09",
+    "deps": [
+     "Y"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "ZZ",
+    "name": "תקופת בדק — 30 יום",
+    "section": "מסירה",
+    "start": "2027-01-10",
+    "due": "2027-02-08",
+    "deps": [
+     "Z"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-11-13",
+  "due_on": "2027-02-08"
+ },
+ {
+  "n": 3,
+  "t": "reno",
+  "name": "שיפוץ דירה — משפחת אברהם, כפר סבא",
+  "anchor": "U",
+  "day": 1,
+  "open": {},
+  "stage": "לפני מסירה: דלתות, כלים סניטריים ותאורה במקביל",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-11",
+    "due": "2026-10-11",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "סיור מדידה ותוכנית עבודה",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-12",
+    "due": "2026-10-14",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הלקוח בחר אריחים וכלים סניטריים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-10-15",
+    "due": "2026-10-21",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "הזמנת אריחים (אספקה כ-3 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-10-22",
+    "due": "2026-11-11",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 38000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "הלקוח אישר את תכנון המטבח",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-10-15",
+    "due": "2026-10-24",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "הזמנת מטבח (ייצור כ-5 שבועות)",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-10-25",
+    "due": "2026-11-28",
+    "deps": [
+     "E"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 65000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "הזמנת דלתות פנים",
+    "section": "חומרים ובחירות לקוח",
+    "start": "2026-10-22",
+    "due": "2026-11-18",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "נגר",
+    "cost": 18000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "הריסה ופינוי פסולת",
+    "section": "הריסה ושלד",
+    "start": "2026-10-15",
+    "due": "2026-10-19",
+    "deps": [
+     "A",
+     "B"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 12000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "בנייה: קירות ופתחים",
+    "section": "הריסה ושלד",
+    "start": "2026-10-20",
+    "due": "2026-10-25",
+    "deps": [
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 16000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "ביקורת שלד",
+    "section": "הריסה ושלד",
+    "start": "2026-10-26",
+    "due": "2026-10-26",
+    "deps": [
+     "I"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "תשלום 2 — השלד הושלם",
+    "section": "הריסה ושלד",
+    "start": "2026-10-27",
+    "due": "2026-10-27",
+    "deps": [
+     "J"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "L",
+    "name": "אינסטלציה",
+    "section": "תשתיות",
+    "start": "2026-10-27",
+    "due": "2026-11-01",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 22000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "M",
+    "name": "חשמל",
+    "section": "תשתיות",
+    "start": "2026-10-27",
+    "due": "2026-11-01",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 24000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "N",
+    "name": "משקופים",
+    "section": "תשתיות",
+    "start": "2026-10-27",
+    "due": "2026-10-29",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 6000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "O",
+    "name": "ביקורת תשתיות ובדיקת לחץ",
+    "section": "תשתיות",
+    "start": "2026-11-02",
+    "due": "2026-11-02",
+    "deps": [
+     "L",
+     "M",
+     "N"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "P",
+    "name": "טיח",
+    "section": "גמרים",
+    "start": "2026-11-03",
+    "due": "2026-11-10",
+    "deps": [
+     "O"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "טייח",
+    "cost": 19000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "Q",
+    "name": "ריצוף",
+    "section": "גמרים",
+    "start": "2026-11-12",
+    "due": "2026-11-19",
+    "deps": [
+     "O",
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 21000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "R",
+    "name": "חיפוי קרמיקה",
+    "section": "גמרים",
+    "start": "2026-11-20",
+    "due": "2026-11-25",
+    "deps": [
+     "Q"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 14000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "S",
+    "name": "התקנת מטבח",
+    "section": "גמרים",
+    "start": "2026-11-29",
+    "due": "2026-12-02",
+    "deps": [
+     "R",
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "T",
+    "name": "צבע — שכבות ראשונות",
+    "section": "גמרים",
+    "start": "2026-11-26",
+    "due": "2026-11-30",
+    "deps": [
+     "P",
+     "R"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 9000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "U",
+    "name": "התקנת כנפי דלתות",
+    "section": "גמרים",
+    "start": "2026-12-01",
+    "due": "2026-12-02",
+    "deps": [
+     "T",
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "V",
+    "name": "התקנת כלים סניטריים",
+    "section": "גמרים",
+    "start": "2026-12-01",
+    "due": "2026-12-02",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 4000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "W",
+    "name": "התקנת גופי תאורה",
+    "section": "גמרים",
+    "start": "2026-12-01",
+    "due": "2026-12-02",
+    "deps": [
+     "T"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "X",
+    "name": "צבע גמר ותיקונים",
+    "section": "גמרים",
+    "start": "2026-12-03",
+    "due": "2026-12-05",
+    "deps": [
+     "U",
+     "V",
+     "W",
+     "S"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 5000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Y",
+    "name": "ביקורת מסירה עם הלקוח",
+    "section": "מסירה",
+    "start": "2026-12-06",
+    "due": "2026-12-06",
+    "deps": [
+     "X"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Z",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2026-12-07",
+    "due": "2026-12-07",
+    "deps": [
+     "Y"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "ZZ",
+    "name": "תקופת בדק — 30 יום",
+    "section": "מסירה",
+    "start": "2026-12-08",
+    "due": "2027-01-06",
+    "deps": [
+     "Z"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-11",
+  "due_on": "2027-01-06"
+ },
+ {
+  "n": 4,
+  "t": "kitchen",
+  "name": "מטבח — יעל מזרחי, גבעתיים",
+  "anchor": "K",
+  "day": 1,
+  "open": {},
+  "stage": "התקנת ארונות",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-25",
+    "due": "2026-10-25",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "מדידה בבית הלקוח",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-26",
+    "due": "2026-10-26",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הלקוח אישר את תכנון המטבח",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-27",
+    "due": "2026-11-02",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "הזמנת מטבח (ייצור כ-4 שבועות)",
+    "section": "חומרים",
+    "start": "2026-11-03",
+    "due": "2026-11-30",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 58000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "הזמנת חיפוי קיר",
+    "section": "חומרים",
+    "start": "2026-11-03",
+    "due": "2026-11-16",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 6000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "פירוק המטבח הישן",
+    "section": "עבודה בשטח",
+    "start": "2026-11-03",
+    "due": "2026-11-04",
+    "deps": [
+     "C"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "התאמות אינסטלציה",
+    "section": "עבודה בשטח",
+    "start": "2026-11-05",
+    "due": "2026-11-06",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 4500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "התאמות חשמל",
+    "section": "עבודה בשטח",
+    "start": "2026-11-05",
+    "due": "2026-11-06",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 4000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "ביקורת תשתיות",
+    "section": "עבודה בשטח",
+    "start": "2026-11-07",
+    "due": "2026-11-07",
+    "deps": [
+     "G",
+     "H"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "חיפוי קיר",
+    "section": "עבודה בשטח",
+    "start": "2026-11-17",
+    "due": "2026-11-19",
+    "deps": [
+     "I",
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 5000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "התקנת ארונות",
+    "section": "התקנה",
+    "start": "2026-12-01",
+    "due": "2026-12-02",
+    "deps": [
+     "J",
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "מדידה וייצור משטח אבן",
+    "section": "התקנה",
+    "start": "2026-12-03",
+    "due": "2026-12-09",
+    "deps": [
+     "K"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 9000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "התקנת משטח, כיור וכיריים",
+    "section": "התקנה",
+    "start": "2026-12-10",
+    "due": "2026-12-10",
+    "deps": [
+     "L"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "N",
+    "name": "ביקורת מסירה",
+    "section": "מסירה",
+    "start": "2026-12-11",
+    "due": "2026-12-11",
+    "deps": [
+     "M"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "O",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2026-12-12",
+    "due": "2026-12-12",
+    "deps": [
+     "N"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-25",
+  "due_on": "2026-12-12"
+ },
+ {
+  "n": 5,
+  "t": "kitchen",
+  "name": "מטבח — משפחת פרץ, חולון",
+  "anchor": "O",
+  "day": 10,
+  "open": {},
+  "stage": "נמסר",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-05",
+    "due": "2026-10-05",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "מדידה בבית הלקוח",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-06",
+    "due": "2026-10-06",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הלקוח אישר את תכנון המטבח",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-07",
+    "due": "2026-10-13",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "הזמנת מטבח (ייצור כ-4 שבועות)",
+    "section": "חומרים",
+    "start": "2026-10-14",
+    "due": "2026-11-10",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 58000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "הזמנת חיפוי קיר",
+    "section": "חומרים",
+    "start": "2026-10-14",
+    "due": "2026-10-27",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 6000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "פירוק המטבח הישן",
+    "section": "עבודה בשטח",
+    "start": "2026-10-14",
+    "due": "2026-10-15",
+    "deps": [
+     "C"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "התאמות אינסטלציה",
+    "section": "עבודה בשטח",
+    "start": "2026-10-16",
+    "due": "2026-10-17",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 4500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "התאמות חשמל",
+    "section": "עבודה בשטח",
+    "start": "2026-10-16",
+    "due": "2026-10-17",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 4000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "ביקורת תשתיות",
+    "section": "עבודה בשטח",
+    "start": "2026-10-18",
+    "due": "2026-10-18",
+    "deps": [
+     "G",
+     "H"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "חיפוי קיר",
+    "section": "עבודה בשטח",
+    "start": "2026-10-28",
+    "due": "2026-10-30",
+    "deps": [
+     "I",
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 5000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "התקנת ארונות",
+    "section": "התקנה",
+    "start": "2026-11-11",
+    "due": "2026-11-12",
+    "deps": [
+     "J",
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "L",
+    "name": "מדידה וייצור משטח אבן",
+    "section": "התקנה",
+    "start": "2026-11-13",
+    "due": "2026-11-19",
+    "deps": [
+     "K"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מטבחים",
+    "cost": 9000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "M",
+    "name": "התקנת משטח, כיור וכיריים",
+    "section": "התקנה",
+    "start": "2026-11-20",
+    "due": "2026-11-20",
+    "deps": [
+     "L"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מטבחים",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "N",
+    "name": "ביקורת מסירה",
+    "section": "מסירה",
+    "start": "2026-11-21",
+    "due": "2026-11-21",
+    "deps": [
+     "M"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "O",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2026-11-22",
+    "due": "2026-11-22",
+    "deps": [
+     "N"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   }
+  ],
+  "start_on": "2026-10-05",
+  "due_on": "2026-11-22"
+ },
+ {
+  "n": 6,
+  "t": "bath",
+  "name": "חדר רחצה — רון ביטון, נתניה",
+  "anchor": "O",
+  "day": 12,
+  "open": {},
+  "stage": "בתקופת בדק — התקבל דיווח ליקוי",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "מקדמה התקבלה",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-14",
+    "due": "2026-10-14",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "הלקוח בחר אריחים וכלים",
+    "section": "הכנה ואישורים",
+    "start": "2026-10-15",
+    "due": "2026-10-19",
+    "deps": [
+     "A"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הזמנת אריחים וכלים",
+    "section": "חומרים",
+    "start": "2026-10-20",
+    "due": "2026-11-02",
+    "deps": [
+     "B"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 14000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "פירוק והריסה",
+    "section": "עבודה בשטח",
+    "start": "2026-10-15",
+    "due": "2026-10-16",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 3500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "אינסטלציה",
+    "section": "עבודה בשטח",
+    "start": "2026-10-17",
+    "due": "2026-10-19",
+    "deps": [
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 7000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "חשמל",
+    "section": "עבודה בשטח",
+    "start": "2026-10-17",
+    "due": "2026-10-17",
+    "deps": [
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 1800,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "איטום רצפה וקירות",
+    "section": "עבודה בשטח",
+    "start": "2026-10-20",
+    "due": "2026-10-21",
+    "deps": [
+     "E",
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 3000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "בדיקת הצפה — 48 שעות",
+    "section": "עבודה בשטח",
+    "start": "2026-10-22",
+    "due": "2026-10-23",
+    "deps": [
+     "G"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "ריצוף וחיפוי",
+    "section": "גמרים",
+    "start": "2026-11-03",
+    "due": "2026-11-07",
+    "deps": [
+     "H",
+     "C"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "רצף",
+    "cost": 9000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "התקנת כלים סניטריים",
+    "section": "גמרים",
+    "start": "2026-11-08",
+    "due": "2026-11-08",
+    "deps": [
+     "I"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "אינסטלטור",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "התקנת ארון אמבטיה",
+    "section": "גמרים",
+    "start": "2026-11-08",
+    "due": "2026-11-08",
+    "deps": [
+     "I"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "נגר",
+    "cost": 2500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "L",
+    "name": "מקלחון זכוכית: מדידה וייצור",
+    "section": "גמרים",
+    "start": "2026-11-08",
+    "due": "2026-11-17",
+    "deps": [
+     "I"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק",
+    "cost": 3800,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "M",
+    "name": "ביקורת מסירה",
+    "section": "מסירה",
+    "start": "2026-11-18",
+    "due": "2026-11-18",
+    "deps": [
+     "J",
+     "K",
+     "L"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "N",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2026-11-19",
+    "due": "2026-11-19",
+    "deps": [
+     "M"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "O",
+    "name": "תקופת בדק — 30 יום",
+    "section": "מסירה",
+    "start": "2026-11-20",
+    "due": "2026-12-19",
+    "deps": [
+     "N"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-14",
+  "due_on": "2026-12-19"
+ },
+ {
+  "n": 7,
+  "t": "mamad",
+  "name": "ממ״ד — משפחת דהן, מודיעין",
+  "anchor": "C",
+  "day": 20,
+  "open": {
+   "D": 30
+  },
+  "stage": "ממתינים להיתר בנייה",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "חוזה ומקדמה",
+    "section": "תכנון והיתר",
+    "start": "2026-10-28",
+    "due": "2026-10-28",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "מדידה ותכנון קונסטרוקטיבי",
+    "section": "תכנון והיתר",
+    "start": "2026-10-29",
+    "due": "2026-11-11",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "קונסטרוקטור",
+    "cost": 9000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הגשת בקשה להיתר בנייה",
+    "section": "תכנון והיתר",
+    "start": "2026-11-12",
+    "due": "2026-11-14",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "משרד",
+    "cost": 3500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "היתר בנייה התקבל",
+    "section": "תכנון והיתר",
+    "start": "2026-11-15",
+    "due": "2027-01-01",
+    "deps": [
+     "C"
+    ],
+    "kind": "ביקורת",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "E",
+    "name": "הזמנת דלת הדף וחלון הדף",
+    "section": "חומרים",
+    "start": "2027-01-02",
+    "due": "2027-01-31",
+    "deps": [
+     "D"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק הדף",
+    "cost": 16000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "F",
+    "name": "חפירה ויסודות",
+    "section": "שלד",
+    "start": "2027-01-02",
+    "due": "2027-01-08",
+    "deps": [
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 18000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "G",
+    "name": "ביקורת ברזל לפני יציקה",
+    "section": "שלד",
+    "start": "2027-01-09",
+    "due": "2027-01-09",
+    "deps": [
+     "F"
+    ],
+    "kind": "ביקורת",
+    "team": "קונסטרוקטור",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "H",
+    "name": "שלד בטון מזוין — קירות ותקרה",
+    "section": "שלד",
+    "start": "2027-01-10",
+    "due": "2027-01-23",
+    "deps": [
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 52000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "I",
+    "name": "תשלום 2 — השלד הושלם",
+    "section": "שלד",
+    "start": "2027-01-24",
+    "due": "2027-01-24",
+    "deps": [
+     "H"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "J",
+    "name": "אשפרת בטון",
+    "section": "שלד",
+    "start": "2027-01-24",
+    "due": "2027-02-06",
+    "deps": [
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "K",
+    "name": "חשמל ותקשורת",
+    "section": "מערכות וגמרים",
+    "start": "2027-02-07",
+    "due": "2027-02-10",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 6000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "התקנת מערכת סינון",
+    "section": "מערכות וגמרים",
+    "start": "2027-02-07",
+    "due": "2027-02-08",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "ספק סינון",
+    "cost": 9500,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "טיח",
+    "section": "מערכות וגמרים",
+    "start": "2027-02-07",
+    "due": "2027-02-11",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "טייח",
+    "cost": 7000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "N",
+    "name": "התקנת דלת וחלון הדף",
+    "section": "מערכות וגמרים",
+    "start": "2027-02-07",
+    "due": "2027-02-08",
+    "deps": [
+     "J",
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "ספק הדף",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "O",
+    "name": "צבע",
+    "section": "מערכות וגמרים",
+    "start": "2027-02-12",
+    "due": "2027-02-14",
+    "deps": [
+     "M",
+     "N"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 3500,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "P",
+    "name": "בדיקות ואישור סופי",
+    "section": "מסירה",
+    "start": "2027-02-15",
+    "due": "2027-02-16",
+    "deps": [
+     "K",
+     "L",
+     "O"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Q",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2027-02-17",
+    "due": "2027-02-17",
+    "deps": [
+     "P"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-28",
+  "due_on": "2027-02-17"
+ },
+ {
+  "n": 8,
+  "t": "mamad",
+  "name": "ממ״ד — משפחת אוחיון, באר שבע",
+  "anchor": "H",
+  "day": 6,
+  "open": {},
+  "stage": "שלד בטון מזוין",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "חוזה ומקדמה",
+    "section": "תכנון והיתר",
+    "start": "2026-10-30",
+    "due": "2026-10-30",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "מדידה ותכנון קונסטרוקטיבי",
+    "section": "תכנון והיתר",
+    "start": "2026-10-31",
+    "due": "2026-11-13",
+    "deps": [
+     "A"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "קונסטרוקטור",
+    "cost": 9000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הגשת בקשה להיתר בנייה",
+    "section": "תכנון והיתר",
+    "start": "2026-11-14",
+    "due": "2026-11-16",
+    "deps": [
+     "B"
+    ],
+    "kind": "אישור לקוח",
+    "team": "משרד",
+    "cost": 3500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "היתר בנייה התקבל",
+    "section": "תכנון והיתר",
+    "start": "2026-11-17",
+    "due": "2026-11-17",
+    "deps": [
+     "C"
+    ],
+    "kind": "ביקורת",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "הזמנת דלת הדף וחלון הדף",
+    "section": "חומרים",
+    "start": "2026-11-18",
+    "due": "2026-12-17",
+    "deps": [
+     "D"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "ספק הדף",
+    "cost": 16000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "F",
+    "name": "חפירה ויסודות",
+    "section": "שלד",
+    "start": "2026-11-18",
+    "due": "2026-11-24",
+    "deps": [
+     "D"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 18000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "ביקורת ברזל לפני יציקה",
+    "section": "שלד",
+    "start": "2026-11-25",
+    "due": "2026-11-25",
+    "deps": [
+     "F"
+    ],
+    "kind": "ביקורת",
+    "team": "קונסטרוקטור",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "שלד בטון מזוין — קירות ותקרה",
+    "section": "שלד",
+    "start": "2026-11-26",
+    "due": "2026-12-09",
+    "deps": [
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 52000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "I",
+    "name": "תשלום 2 — השלד הושלם",
+    "section": "שלד",
+    "start": "2026-12-10",
+    "due": "2026-12-10",
+    "deps": [
+     "H"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   },
+   {
+    "key": "J",
+    "name": "אשפרת בטון",
+    "section": "שלד",
+    "start": "2026-12-10",
+    "due": "2026-12-23",
+    "deps": [
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "K",
+    "name": "חשמל ותקשורת",
+    "section": "מערכות וגמרים",
+    "start": "2026-12-24",
+    "due": "2026-12-27",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 6000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "התקנת מערכת סינון",
+    "section": "מערכות וגמרים",
+    "start": "2026-12-24",
+    "due": "2026-12-25",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "ספק סינון",
+    "cost": 9500,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "טיח",
+    "section": "מערכות וגמרים",
+    "start": "2026-12-24",
+    "due": "2026-12-28",
+    "deps": [
+     "J"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "טייח",
+    "cost": 7000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "N",
+    "name": "התקנת דלת וחלון הדף",
+    "section": "מערכות וגמרים",
+    "start": "2026-12-24",
+    "due": "2026-12-25",
+    "deps": [
+     "J",
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "ספק הדף",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "O",
+    "name": "צבע",
+    "section": "מערכות וגמרים",
+    "start": "2026-12-29",
+    "due": "2026-12-31",
+    "deps": [
+     "M",
+     "N"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צבעי",
+    "cost": 3500,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "P",
+    "name": "בדיקות ואישור סופי",
+    "section": "מסירה",
+    "start": "2027-01-01",
+    "due": "2027-01-02",
+    "deps": [
+     "K",
+     "L",
+     "O"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "Q",
+    "name": "מסירה ותשלום אחרון",
+    "section": "מסירה",
+    "start": "2027-01-03",
+    "due": "2027-01-03",
+    "deps": [
+     "P"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-30",
+  "due_on": "2027-01-03"
+ },
+ {
+  "n": 9,
+  "t": "mobile",
+  "name": "ממ״ד יביל — משפחת גבאי, קריית שמונה",
+  "anchor": "G",
+  "day": 4,
+  "open": {},
+  "stage": "ייצור במפעל במקביל להכנת השטח",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "חוזה ומקדמה",
+    "section": "הזמנה",
+    "start": "2026-11-21",
+    "due": "2026-11-21",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "הלקוח אישר דגם ומיקום הצבה",
+    "section": "הזמנה",
+    "start": "2026-11-22",
+    "due": "2026-11-24",
+    "deps": [
+     "A"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הזמנה נשלחה למפעל",
+    "section": "הזמנה",
+    "start": "2026-11-25",
+    "due": "2026-11-25",
+    "deps": [
+     "B"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מפעל ממ״דים",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "ייצור במפעל",
+    "section": "מסלול המפעל",
+    "start": "2026-11-26",
+    "due": "2026-12-23",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מפעל ממ״דים",
+    "cost": 98000,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "E",
+    "name": "בדיקת גישה למנוף",
+    "section": "מסלול השטח",
+    "start": "2026-11-25",
+    "due": "2026-11-25",
+    "deps": [
+     "B"
+    ],
+    "kind": "ביקורת",
+    "team": "מנופאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "יציקת משטח בטון",
+    "section": "מסלול השטח",
+    "start": "2026-11-26",
+    "due": "2026-11-27",
+    "deps": [
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 8000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "אשפרת המשטח",
+    "section": "מסלול השטח",
+    "start": "2026-11-28",
+    "due": "2026-12-11",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "H",
+    "name": "הכנת הזנת חשמל",
+    "section": "מסלול השטח",
+    "start": "2026-11-28",
+    "due": "2026-11-28",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 2500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "תיאום הובלה ומנוף",
+    "section": "הצבה",
+    "start": "2026-12-24",
+    "due": "2026-12-24",
+    "deps": [
+     "D",
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנופאי",
+    "cost": 6500,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "J",
+    "name": "הובלה והצבה במנוף",
+    "section": "הצבה",
+    "start": "2026-12-25",
+    "due": "2026-12-25",
+    "deps": [
+     "I"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנופאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "K",
+    "name": "חיבור לחשמל",
+    "section": "הצבה",
+    "start": "2026-12-26",
+    "due": "2026-12-26",
+    "deps": [
+     "J",
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "ביקורת ומסירה",
+    "section": "הצבה",
+    "start": "2026-12-27",
+    "due": "2026-12-27",
+    "deps": [
+     "K"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "תשלום אחרון",
+    "section": "הצבה",
+    "start": "2026-12-28",
+    "due": "2026-12-28",
+    "deps": [
+     "L"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-11-21",
+  "due_on": "2026-12-28"
+ },
+ {
+  "n": 10,
+  "t": "mobile",
+  "name": "ממ״ד יביל — משפחת עזרא, שדרות",
+  "anchor": "K",
+  "day": 0,
+  "open": {},
+  "stage": "הוצב במנוף, חיבור לחשמל היום",
+  "tasks": [
+   {
+    "key": "A",
+    "name": "חוזה ומקדמה",
+    "section": "הזמנה",
+    "start": "2026-10-28",
+    "due": "2026-10-28",
+    "deps": [],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "B",
+    "name": "הלקוח אישר דגם ומיקום הצבה",
+    "section": "הזמנה",
+    "start": "2026-10-29",
+    "due": "2026-10-31",
+    "deps": [
+     "A"
+    ],
+    "kind": "אישור לקוח",
+    "team": "לקוח",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "C",
+    "name": "הזמנה נשלחה למפעל",
+    "section": "הזמנה",
+    "start": "2026-11-01",
+    "due": "2026-11-01",
+    "deps": [
+     "B"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מפעל ממ״דים",
+    "cost": 0,
+    "milestone": true,
+    "completed": true
+   },
+   {
+    "key": "D",
+    "name": "ייצור במפעל",
+    "section": "מסלול המפעל",
+    "start": "2026-11-02",
+    "due": "2026-11-29",
+    "deps": [
+     "C"
+    ],
+    "kind": "הזמנת חומרים",
+    "team": "מפעל ממ״דים",
+    "cost": 98000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "E",
+    "name": "בדיקת גישה למנוף",
+    "section": "מסלול השטח",
+    "start": "2026-11-01",
+    "due": "2026-11-01",
+    "deps": [
+     "B"
+    ],
+    "kind": "ביקורת",
+    "team": "מנופאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "F",
+    "name": "יציקת משטח בטון",
+    "section": "מסלול השטח",
+    "start": "2026-11-02",
+    "due": "2026-11-03",
+    "deps": [
+     "E"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 8000,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "G",
+    "name": "אשפרת המשטח",
+    "section": "מסלול השטח",
+    "start": "2026-11-04",
+    "due": "2026-11-17",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "צוות פנימי",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "H",
+    "name": "הכנת הזנת חשמל",
+    "section": "מסלול השטח",
+    "start": "2026-11-04",
+    "due": "2026-11-04",
+    "deps": [
+     "F"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 2500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "I",
+    "name": "תיאום הובלה ומנוף",
+    "section": "הצבה",
+    "start": "2026-11-30",
+    "due": "2026-11-30",
+    "deps": [
+     "D",
+     "G"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנופאי",
+    "cost": 6500,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "J",
+    "name": "הובלה והצבה במנוף",
+    "section": "הצבה",
+    "start": "2026-12-01",
+    "due": "2026-12-01",
+    "deps": [
+     "I"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "מנופאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": true
+   },
+   {
+    "key": "K",
+    "name": "חיבור לחשמל",
+    "section": "הצבה",
+    "start": "2026-12-02",
+    "due": "2026-12-02",
+    "deps": [
+     "J",
+     "H"
+    ],
+    "kind": "עבודה בשטח",
+    "team": "חשמלאי",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "L",
+    "name": "ביקורת ומסירה",
+    "section": "הצבה",
+    "start": "2026-12-03",
+    "due": "2026-12-03",
+    "deps": [
+     "K"
+    ],
+    "kind": "ביקורת",
+    "team": "מנהל עבודה",
+    "cost": 0,
+    "milestone": false,
+    "completed": false
+   },
+   {
+    "key": "M",
+    "name": "תשלום אחרון",
+    "section": "הצבה",
+    "start": "2026-12-04",
+    "due": "2026-12-04",
+    "deps": [
+     "L"
+    ],
+    "kind": "תשלום",
+    "team": "משרד",
+    "cost": 0,
+    "milestone": true,
+    "completed": false
+   }
+  ],
+  "start_on": "2026-10-28",
+  "due_on": "2026-12-04"
+ }
+]

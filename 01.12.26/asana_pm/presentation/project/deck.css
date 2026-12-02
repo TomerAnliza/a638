@@ -1,0 +1,100 @@
+/* ממדי העתיד — tokens from the design system (light theme) */
+:root {
+  --ground: #F2F0EB;
+  --surface: #FBFAF7;
+  --ink: #1A1E1C;
+  --ink-muted: #545B57;
+  --brand: #14443D;
+  --brand-tint: #D8E8E4;
+  --accent: #F2B705;
+  --accent-ink: #2A2100;
+  --line: #D6D8D2;
+  --success: #2E7A4C;
+  --danger: #B23A2A;
+  --on-dark-muted: #B9C7C2;
+}
+
+/* Slides ignores `direction`: every row is row-reverse, and text lines carry RLE/PDF marks */
+section {
+  box-sizing: border-box;
+  padding: 128px;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: 'Assistant', 'Arial Hebrew', Arial, sans-serif;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* type scale: 104 / 72 / 48 / 34 / 30 / 24 */
+.eyebrow { font-size: 26px; line-height: 32px; font-weight: 700; color: var(--brand); }
+.display { font-family: 'Rubik', Arial, sans-serif; font-size: 104px; line-height: 108px; font-weight: 700; }
+.t { font-family: 'Rubik', Arial, sans-serif; font-size: 72px; line-height: 80px; font-weight: 700; color: var(--ink); }
+.ts { font-family: 'Rubik', Arial, sans-serif; font-size: 48px; line-height: 56px; font-weight: 700; color: var(--ink); }
+.ct { font-family: 'Rubik', Arial, sans-serif; font-size: 34px; line-height: 42px; font-weight: 700; color: var(--ink); }
+.lead { font-size: 36px; line-height: 50px; color: var(--ink-muted); }
+.body { font-size: 30px; line-height: 44px; color: var(--ink-muted); }
+.cap { font-size: 24px; line-height: 32px; color: var(--ink-muted); }
+.strong { color: var(--ink); font-weight: 700; }
+.head { display: flex; flex-direction: column; gap: 8px; }
+.leg { display: flex; flex-direction: column; gap: 14px; }
+
+/* cards */
+.cards { display: flex; flex-direction: row-reverse; flex-wrap: wrap; gap: 32px; }
+.cards .card { flex: 1 1 0; min-width: 0; }
+.cards.c2 .card { flex: 1 1 40%; }
+.card { box-sizing: border-box; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.card.hl { background: var(--brand-tint); border: 2px solid var(--brand-tint); }
+.card .num { font-family: 'Rubik', Arial, sans-serif; font-size: 72px; line-height: 76px; font-weight: 700; color: var(--brand); }
+.card .en { font-size: 24px; line-height: 30px; color: var(--brand); font-weight: 700; }
+.tag { align-self: flex-end; margin: 0; padding: 4px 16px; border-radius: 4px; background: var(--accent); color: var(--accent-ink); font-size: 24px; line-height: 32px; font-weight: 700; }
+.tag.bad { background: var(--danger); color: var(--surface); }
+.tag.ok { background: var(--success); color: var(--surface); }
+
+/* screenshot slides: text column on the right, picture on the left */
+section.shot { flex-direction: row-reverse; align-items: center; gap: 48px; }
+.side { width: 440px; flex: none; display: flex; flex-direction: column; gap: 24px; }
+.shotimg { width: 1176px; height: 620px; object-fit: contain; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(26, 30, 28, 0.16); }
+.pair { display: flex; flex-direction: row-reverse; gap: 64px; }
+.fig { width: 800px; display: flex; flex-direction: column; gap: 16px; }
+.figimg { width: 800px; height: 430px; object-fit: contain; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(26, 30, 28, 0.16); }
+
+/* part openers and statement slides */
+section.part { background: var(--brand); color: var(--ground); justify-content: flex-end; }
+section.part .eyebrow { color: var(--brand-tint); }
+section.part .display { color: var(--ground); width: 1100px; align-self: flex-end; }
+section.part .lead { color: var(--brand-tint); width: 1100px; align-self: flex-end; }
+.lanes { position: absolute; left: 0; top: 0; width: 560px; height: 1080px; }
+section.dark { background: var(--ink); color: var(--ground); }
+section.dark .t, section.dark .display { color: var(--ground); }
+section.dark .lead, section.dark .body { color: var(--on-dark-muted); }
+section.dark .eyebrow { color: var(--accent); }
+section.dark .card .body { color: var(--ink-muted); }
+section.dark .card .ct { color: var(--ink); }
+
+/* tables */
+table.tb { width: 100%; font-size: 28px; color: var(--ink); }
+tr.hl { background: var(--brand-tint); }
+
+/* flow strip */
+.funnel { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 16px; align-items: center; flex-wrap: wrap; }
+.step { margin: 0; padding: 14px 24px; border-radius: 4px; background: var(--surface); border: 2px solid var(--line); font-size: 28px; line-height: 36px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.step.win { background: var(--brand); border: 2px solid var(--brand); color: var(--ground); }
+.step.lost { background: var(--ground); border: 2px dashed var(--line); color: var(--ink-muted); }
+.arrow { width: 36px; height: 20px; flex: none; background: var(--accent); }
+
+/* chain */
+.chain { display: flex; flex-direction: row-reverse; gap: 14px; align-items: stretch; }
+.chain .arrow { align-self: center; }
+.node { box-sizing: border-box; flex: 1; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; padding: 24px 20px; display: flex; flex-direction: column; gap: 8px; }
+.node.hl { background: var(--brand-tint); border: 2px solid var(--brand); }
+.node .en { font-size: 24px; line-height: 30px; color: var(--brand); font-weight: 700; }
+
+/* gentle arrival */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+.card, .node, .fig { animation: rise 420ms ease-out both; }
+.cards .card:nth-child(2), .chain .node:nth-child(3), .pair .fig:nth-child(2) { animation-delay: 120ms; }
+.cards .card:nth-child(3), .chain .node:nth-child(5) { animation-delay: 240ms; }
+.cards .card:nth-child(4), .chain .node:nth-child(7) { animation-delay: 360ms; }
+.chain .node:nth-child(9) { animation-delay: 480ms; }

@@ -1,0 +1,53 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ממדי העתיד</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  /* RTL: the name sits bottom-right; the art box is the left half, x 0–480 */
+  .art { position:absolute; top:0; left:0; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .tint { fill:var(--brand-tint); }
+  .bar { fill:var(--ground); fill-opacity:.42; }
+  .bar.hot { fill:var(--accent); fill-opacity:1; }
+  .link { stroke:var(--ground); stroke-opacity:.42; stroke-width:4; fill:none; }
+  .words { position:absolute; right:32px; bottom:32px; max-width:440px; text-align:right; }
+  .name { margin:0; font-family:var(--font-display); font-size:96px; line-height:.95; font-weight:700; color:var(--ink); }
+  .tag { margin:8px 0 0; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks   brand 416×256 slab (bleeds off the left) carrying the motif · brand-tint 64×64 square stepping toward the name
+  pattern  literal motif — a Gantt chart: 5 staggered bars (16 tall, radius-sm) joined by elbow dependency links; one bar in accent
+  scales   bar height space-4, row pitch 40, links 4px; slab radius-lg
+-->
+<rect class="brand" x="-32" y="16" width="416" height="256" rx="20"/>
+<rect class="tint" x="400" y="192" width="64" height="64" rx="10"/>
+<rect class="bar" x="16" y="48" width="96" height="16" rx="4"/>
+<rect class="bar" x="112" y="88" width="80" height="16" rx="4"/>
+<rect class="bar hot" x="192" y="128" width="112" height="16" rx="4"/>
+<rect class="bar" x="192" y="168" width="64" height="16" rx="4"/>
+<rect class="bar" x="304" y="208" width="56" height="16" rx="4"/>
+<path class="link" d="M112 56 H120 V96"/>
+<path class="link" d="M192 96 H200 V136"/>
+<path class="link" d="M192 96 H200 V176"/>
+<path class="link" d="M304 136 H312 V216"/>
+</svg>
+</div>
+<div class="words">
+<p class="name">ממדי העתיד</p>
+<p class="tag">שיפוצים, מטבחים, חדרי רחצה וממ״דים — כל שלב יודע למה הוא מחכה.</p>
+</div>
+</div>
+</body>
+</html>
