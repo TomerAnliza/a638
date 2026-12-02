@@ -1,0 +1,65 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מסלול</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  /* RTL: the name sits bottom-right; the art box is the left half, x 0–480 */
+  .art { position:absolute; top:0; left:0; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .deep { fill:var(--ink); }
+  .tint { fill:var(--brand-tint); }
+  .cone { fill:var(--accent); }
+  .blk { rx:var(--radius-md); }
+  .slab { rx:var(--radius-lg); }
+  .lane { fill:var(--ground); rx:var(--radius-sm); }
+  .lane.hot { fill:var(--accent); }
+  .words { position:absolute; right:32px; bottom:32px; max-width:440px; text-align:right; }
+  .name { margin:0; font-family:var(--font-display); font-size:104px; line-height:.95; font-weight:800; color:var(--ink); }
+  .tag { margin:8px 0 0; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brand 320×224 slab (identity, largest, bled off the left) · ink 128×160 asphalt · brand-tint 96×96 · accent 64×64 cone (small) — about a third of 960×288
+  arrangement one wide brand slab like a road surface with satellites stepping right toward the name; gutters space-4; bottoms on one line space-8 above the edge
+  pattern     literal motif — lane markings of a road: 3 rows of space-2-tall dashes (pills, rx radius-sm) in ground across the brand slab, 15 dashes, one dash in accent
+  scales      sides in space-8 multiples; gutters space-4; dash 48×8 at a space-16 pitch; corners radius-md, slab radius-lg, dash radius-sm
+-->
+<rect class="brand slab" x="-32" y="32" width="320" height="224" rx="20"/>
+<rect class="deep blk" x="304" y="96" width="128" height="160" rx="10"/>
+<rect class="tint blk" x="448" y="160" width="96" height="96" rx="10"/>
+<rect class="cone blk" x="304" y="16" width="64" height="64" rx="10"/>
+<rect class="lane" x="16" y="92" width="48" height="8" rx="4"/>
+<rect class="lane" x="80" y="92" width="48" height="8" rx="4"/>
+<rect class="lane" x="144" y="92" width="48" height="8" rx="4"/>
+<rect class="lane" x="208" y="92" width="48" height="8" rx="4"/>
+<rect class="lane" x="16" y="140" width="48" height="8" rx="4"/>
+<rect class="lane" x="80" y="140" width="48" height="8" rx="4"/>
+<rect class="lane hot" x="144" y="140" width="48" height="8" rx="4"/>
+<rect class="lane" x="208" y="140" width="48" height="8" rx="4"/>
+<rect class="lane" x="16" y="188" width="48" height="8" rx="4"/>
+<rect class="lane" x="80" y="188" width="48" height="8" rx="4"/>
+<rect class="lane" x="144" y="188" width="48" height="8" rx="4"/>
+<rect class="lane" x="208" y="188" width="48" height="8" rx="4"/>
+<rect class="lane" x="336" y="172" width="48" height="8" rx="4"/>
+<rect class="lane" x="336" y="204" width="48" height="8" rx="4"/>
+<rect class="lane" x="336" y="236" width="48" height="8" rx="4"/>
+</svg>
+</div>
+<div class="words">
+<p class="name">מסלול</p>
+<p class="tag">יבוא ושיווק רכבים חדשים — מנסיעת מבחן ועד המפתח.</p>
+</div>
+</div>
+</body>
+</html>
