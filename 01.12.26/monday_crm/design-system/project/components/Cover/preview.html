@@ -1,0 +1,63 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>קורת גג נדל״ן</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  /* RTL: the name sits bottom-right; the art box is the left half, x 0–480 */
+  .art { position:absolute; top:0; left:0; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .deep { fill:var(--ink); }
+  .tint { fill:var(--brand-tint); }
+  .sun { fill:var(--accent); }
+  .blk { rx:var(--radius-md); }
+  .slab { rx:var(--radius-lg); }
+  .roof { fill:none; stroke:var(--ground); stroke-width:var(--space-2); stroke-linecap:round; stroke-linejoin:round; }
+  .roof.sun-line { stroke:var(--accent); }
+  .words { position:absolute; right:32px; bottom:32px; max-width:440px; text-align:right; }
+  .name { margin:0; font-family:var(--font-display); font-size:96px; line-height:.95; font-weight:700; color:var(--ink); }
+  .tag { margin:8px 0 0; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brand 224×320 slab bled off top and bottom (identity, largest) · ink 128×192 · brand-tint 96×128 · accent 96×64 (the sun, small) — about a third of 960×288
+  arrangement one tall brand slab with satellites stepping down toward the name, gutters space-4, bottoms on one line space-8 above the edge
+  pattern     literal motif — the gable roof of «קורת גג»: 12 two-stroke gables in ground cut into the brand slab, 4 rows × 3 at a space-16 pitch, plus one accent gable on the ink block
+  scales      sides in space-8 multiples; gutters space-4; stroke space-2; corners radius-md, slab radius-lg
+-->
+<rect class="brand slab" x="16" y="-32" width="224" height="320" rx="24"/>
+<rect class="deep blk" x="256" y="64" width="128" height="192" rx="12"/>
+<rect class="tint blk" x="400" y="128" width="96" height="128" rx="12"/>
+<rect class="sun blk" x="256" y="-24" width="96" height="72" rx="12"/>
+<polyline class="roof" points="40,72 64,48 88,72"/>
+<polyline class="roof" points="104,72 128,48 152,72"/>
+<polyline class="roof" points="168,72 192,48 216,72"/>
+<polyline class="roof" points="40,136 64,112 88,136"/>
+<polyline class="roof" points="104,136 128,112 152,136"/>
+<polyline class="roof" points="168,136 192,112 216,136"/>
+<polyline class="roof" points="40,200 64,176 88,200"/>
+<polyline class="roof" points="104,200 128,176 152,200"/>
+<polyline class="roof" points="168,200 192,176 216,200"/>
+<polyline class="roof" points="40,264 64,240 88,264"/>
+<polyline class="roof" points="104,264 128,240 152,264"/>
+<polyline class="roof" points="168,264 192,240 216,264"/>
+<polyline class="roof sun-line" points="288,128 320,96 352,128"/>
+</svg>
+</div>
+<div class="words">
+<p class="name">קורת גג<br>נדל״ן</p>
+<p class="tag">תיווך דירות בכפר סבא, ברעננה ובהוד השרון — מהליד ועד המפתח.</p>
+</div>
+</div>
+</body>
+</html>
