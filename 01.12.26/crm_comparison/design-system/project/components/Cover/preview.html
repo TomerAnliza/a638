@@ -1,0 +1,49 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מצפן</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  /* RTL: the name sits bottom-right; the art box is the left half, x 0–480 */
+  .art { position:absolute; top:0; left:0; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .tint { fill:var(--brand-tint); }
+  .ln { stroke-width:8; fill:none; stroke-linecap:round; }
+  .a { stroke:var(--option-a); } .b { stroke:var(--option-b); } .c { stroke:var(--option-c); }
+  .hub { fill:var(--ground); }
+  .needle { fill:var(--accent); }
+  .words { position:absolute; right:32px; bottom:32px; max-width:440px; text-align:right; }
+  .name { margin:0; font-family:var(--font-display); font-size:96px; line-height:.95; font-weight:800; color:var(--ink); }
+  .tag { margin:8px 0 0; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks   brand 416×256 slab (bleeds off the left) · brand-tint square stepping toward the name
+  pattern  a fork: three option lines leave one hub and split; an accent needle points at one
+-->
+<rect class="brand" x="-32" y="16" width="416" height="256" rx="20"/>
+<rect class="tint" x="400" y="192" width="64" height="64" rx="10"/>
+<path class="ln a" d="M320 144 C240 144 200 64 40 64"/>
+<path class="ln b" d="M320 144 H40"/>
+<path class="ln c" d="M320 144 C240 144 200 224 40 224"/>
+<circle class="hub" cx="320" cy="144" r="18"/>
+<path class="needle" d="M320 136 L244 104 L320 152 Z"/>
+</svg>
+</div>
+<div class="words">
+<p class="name">מצפן</p>
+<p class="tag">השוואה והחלטה — שלוש דרכים, שאלה אחת: בשביל מה?</p>
+</div>
+</div>
+</body>
+</html>
