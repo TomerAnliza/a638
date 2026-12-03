@@ -382,25 +382,67 @@ S["part-market"] = part("part-market", "חלק ו׳", "המפה הרחבה", "מ
 S["categories"] = f'''<section id="categories">
 {head("שש קטגוריות", "כל מערכת נכנסת למגירה")}
 {table(["קטגוריה", "השאלה המרכזית", "דוגמאות", "מהשיעורים שלנו"], [
- ["CRM ממוקד מכירות", "איפה כל עסקה?", "Pipedrive · Zoho CRM", "—"],
- ["פלטפורמת לקוח", "כל מה שקשור ללקוח, בכל מחלקה", "Salesforce · HubSpot · Microsoft Dynamics 365", "HubSpot"],
- ["פלטפורמת עבודה גמישה", "איזה תהליך שתבנו", "monday · ClickUp · Airtable", "monday"],
+ ["CRM ממוקד מכירות ומוקד", "איפה כל עסקה, ומי חוזר לליד?", "Pipedrive · Zoho CRM · כוורת · CallMarker", "—"],
+ ["פלטפורמת לקוח", "כל מה שקשור ללקוח, בכל מחלקה", "Salesforce · HubSpot · Microsoft Dynamics 365 · Fireberry · GoHighLevel", "HubSpot"],
+ ["פלטפורמת עבודה גמישה", "איזה תהליך שתבנו", "monday · Origami · ClickUp · Airtable", "monday"],
  ["ניהול עבודה ופרויקטים", "מי עושה מה ומה תלוי במה", "Asana · Jira · Trello", "Asana"],
  ["שירות ותמיכה", "מה הלקוח ביקש ומתי נסגר", "Zendesk · Freshdesk · ServiceNow", "כרטיסים ב-HubSpot"],
  ["ERP", "כסף, מלאי, רכש וייצור", "SAP · Oracle NetSuite · Priority · Odoo", "—"],
-], [20, 26, 34, 20], hl=(1,))}
-<p class="cap">שיוך מאומת מול האתרים הרשמיים: Pipedrive, Salesforce, HubSpot, monday, Asana, NetSuite, SAP, Priority (3 בדצמבר 2026). שאר השמות — שיוך כללי, לא אומת.</p>
+], [20, 24, 38, 18], hl=(1,))}
+<p class="cap">שיוך מאומת מול האתרים הרשמיים (3 בדצמבר 2026) לשלוש-עשרה מערכות, ובהן כוורת · Fireberry · Origami · CallMarker · GoHighLevel. שאר השמות — שיוך כללי, לא אומת.</p>
 <aside>«פלטפורמת עבודה גמישה» ו«ניהול עבודה» קרובות זו לזו. אפשר לשאול את הכיתה למה הן נפרדות: monday בונה כל תהליך, Asana מתמחה ברשת של משימות.</aside>
 </section>'''
 
 S["pipedrive-sf"] = f'''<section id="pipedrive-sf">
-{head("שני קצוות של CRM", "Pipedrive מול Salesforce")}
+{head("שלוש דרכים אחרות לבנות CRM", "ממוקד, ארגוני, והכול-באחד לסוכנויות")}
 {cards([
- {"t": "Pipedrive", "en": "Sales CRM · Pipeline-first", "b": "CRM למכירות: הצינור במרכז, פעילויות ויעדים סביבו. אין גרסה חינמית — ניסיון של 14 יום. מתאים לצוות מכירות קטן שרוצה סדר בעסקאות, לא פלטפורמה.", "tag": "ממוקד", "tagcls": ""},
- {"t": "Salesforce", "en": "Customer 360", "b": "פלטפורמת לקוח רחבה: מכירות, שירות, שיווק ומסחר, ולפי האתר גם תפעול וכספים. נמכרת בחבילות ותוספות. מתאים לארגון גדול עם צוות שמטמיע ומתחזק.", "tag": "פלטפורמה", "tagcls": "ok"},
-], "cards c2")}
+ {"t": "Pipedrive", "en": "Sales CRM · Pipeline-first", "b": "CRM למכירות: הצינור במרכז, פעילויות ויעדים סביבו. אין גרסה חינמית — ניסיון של 14 יום. לצוות מכירות קטן שרוצה סדר בעסקאות.", "tag": "ממוקד", "tagcls": ""},
+ {"t": "Salesforce", "en": "Customer 360", "b": "פלטפורמת לקוח רחבה: מכירות, שירות, שיווק ומסחר, ולפי האתר גם תפעול וכספים. לארגון גדול עם צוות שמטמיע ומתחזק.", "tag": "ארגוני", "tagcls": "ok"},
+ {"t": "GoHighLevel", "en": "All-in-one for agencies", "b": "CRM יחד עם אתרים ומשפכים, מעקב שיחות, SMS וווטסאפ, חשבוניות וניהול ביקורות. מכוונת לסוכנויות שיווק שמנהלות לקוחות רבים.", "tag": "הכול-באחד", "tagcls": ""},
+])}
 <p class="lead"><span class="strong">HubSpot יושבת באמצע:</span> פלטפורמת לקוח, עם כניסה חינמית ומבנה מוכן יותר.</p>
-<aside>הנתונים על Pipedrive ו-Salesforce מהאתרים הרשמיים שלהן (נבדק 3 בדצמבר 2026). מחירים לא נבדקו — הם משתנים ותלויים בחבילה. לא פתחנו חשבון באף אחת מהשתיים.</aside>
+<aside>הנתונים על שלוש המערכות מהאתרים הרשמיים שלהן (נבדק 3 בדצמבר 2026). GoHighLevel מציגה את עצמה כפלטפורמה לסוכנויות («take your Agency to the Next Level»), ורשימת הכלים שבכרטיס — מעמוד הבית שלה. מחירים לא נבדקו — הם משתנים ותלויים בחבילה. לא פתחנו חשבון באף אחת מהשתיים.</aside>
+</section>'''
+
+S["israel"] = f'''<section id="israel">
+{head("תוצרת הארץ", "המערכות הישראליות — ולאיזו מגירה כל אחת שייכת")}
+{table(["מערכת", "מגירה", "מה מבדל אותה, לפי האתר שלה"], [
+ ["כוורת", "CRM למוקדי מכירות ושירות", "לידים, לקוחות ומשימות; ווטסאפ רשמי; חיבור למרכזייה בענן והקלטת שיחות לכרטיס הלקוח; מסמכי תשלום וסליקה"],
+ ["Fireberry (לשעבר Powerlink)", "פלטפורמת לקוח", "מודולים למכירות, שיווק ושירות; הרשמה חינמית; עוזר AI לפניות"],
+ ["Origami", "פלטפורמה גמישה ללא קוד", "בונים מערכת מותאמת: CRM, משאבי אנוש ו-ERP במקום אחד, ועד מערכות איכות לרגולציה"],
+ ["CallMarker", "פלטפורמת מכירות למוקד, עם AI", "CRM, טלפוניה, ווטסאפ ומייל, ומעליהם AI שמנתח שיחות ומבצע פעולות בעצמו"],
+ ["Priority", "ERP", "כספים, רכש, מלאי, ייצור, פרויקטים — וגם מודול CRM"],
+ ["monday", "פלטפורמת עבודה גמישה", "החברה הישראלית שבנינו בה את קורת גג"],
+], [22, 24, 54], hl=(0, 3))}
+<p class="cap">התיאורים מהאתרים הרשמיים (נבדק 3 בדצמבר 2026) — טענות של היצרן, לא בדיקה שלנו. לא פתחנו חשבון באף אחת מהן חוץ מ-monday.</p>
+<aside>המעבר מ-Powerlink ל-Fireberry, ודיווח בכלכליסט ש-Priority רוכשת את Fireberry — ממקורות משניים, לא אומתו מול הודעה רשמית. ש-monday ו-Priority ישראליות — ידוע, לא נבדק במקור. כוורת וקולמרקר — מערכות שתומר מכיר מהעבודה; כדאי לשאול אותו מה הניסיון שלו מולן.</aside>
+</section>'''
+
+S["israel-why"] = f'''<section id="israel-why">
+{head("למה לבחור מקומי", "מה שנשבר לנו בשלושת השיעורים — ומה מערכת ישראלית מבטיחה")}
+{table(["מה נתקלנו בו", "איפה", "מה המערכות הישראליות מציעות"], [
+ ["אין ₪ ברשימת המטבעות", "Asana", "₪, מסמכי תשלום וסליקה ישראלית (כוורת)"],
+ ["טופס שבנוי משמאל לימין", "Asana", "ממשק בעברית מהיסוד"],
+ ["GDPR ושיוך לפי דומיין כברירת מחדל", "HubSpot", "ברירות מחדל שנבנו לעסק ישראלי"],
+ ["הלידים מגיעים בטלפון ובווטסאפ", "שלושתן — בלי מרכזייה", "חיבור למרכזייה, הקלטת שיחות, ווטסאפ רשמי (כוורת, CallMarker)"],
+], [34, 22, 44])}
+{cards([
+ {"t": "המחיר", "b": "מערכת אקולוגית קטנה יותר: פחות אינטגרציות מוכנות, פחות קהילה ומדריכים, ופחות מפתחים שמכירים את ה-API.", "tag": "לשקול", "tagcls": "bad"},
+ {"t": "השאלה", "b": "כמה מהעבודה שלכם היא טלפון, ווטסאפ וסליקה בשקלים? ככל שיותר — היתרון המקומי גדל.", "tag": "להחליט", "tagcls": "", "hl": True},
+], "cards c2")}
+<aside>העמודה הימנית היא מה שהיצרנים מצהירים באתרים שלהם; לא בדקנו בפועל. «מערכת אקולוגית קטנה יותר» — הכללה, לא נתון שנמדד.</aside>
+</section>'''
+
+S["callmarker"] = f'''<section id="callmarker" class="dark">
+<p class="eyebrow">קטגוריה שנולדת עכשיו</p>
+<h2 class="t">מ-CRM שזוכר — למערכת שעושה</h2>
+{cards([
+ {"t": "CRM קלאסי", "b": "רושם ליד, מזכיר לנציג להתקשר, ומחכה שמישהו יעדכן סטטוס.", "tag": "זוכר", "tagcls": "mid"},
+ {"t": "CRM עם אוטומציה", "b": "«כשהסטטוס משתנה — שלח ווטסאפ». אתם מגדירים את הכלל מראש.", "tag": "מגיב", "tagcls": ""},
+ {"t": "פלטפורמת AI למוקד", "b": "מנתחת שיחות, מתעדפת לידים ומבצעת פעולות בעצמה — חיוג, הודעה, משימה. CallMarker היא הדוגמה הישראלית.", "tag": "פועל", "tagcls": "ok", "hl": True},
+])}
+<p class="lead">השאלה החדשה בבחירה: <span class="strong">כמה החלטות אני מוכן שהמערכת תקבל במקומי — ואיך אבדוק אותן?</span></p>
+<aside>התיאור של CallMarker מהאתר הרשמי שלה (נבדק 3 בדצמבר 2026): «The system controls every action, makes decisions, and executes them on your behalf». לא בדקנו בפועל. הלקח מ-HubSpot רלוונטי כאן במיוחד: עוזר AI «אישר» שינוי שלא נשמר — מה שמערכת עושה לבד צריך לבדוק במסך.</aside>
 </section>'''
 
 S["spectrum"] = f'''<section id="spectrum">
@@ -552,7 +594,7 @@ S["summary"] = f'''<section id="summary">
  ["monday", "פלטפורמה שבונים — לתהליכים ייחודיים"],
  ["HubSpot", "פלטפורמת לקוח — לידים, מכירות ושירות על אותו אדם"],
  ["Asana", "ניהול עבודה — תלויות, נתיב קריטי ותיק"],
- ["המפה הרחבה", "CRM ממוקד, פלטפורמת לקוח, עבודה, שירות, ERP"],
+ ["המפה הרחבה", "שש מגירות, מ-Pipedrive ועד ERP, כולל המערכות הישראליות ו-GoHighLevel"],
  ["ERP", "מודולים על מסד נתונים אחד: כסף, מלאי, רכש"],
 ], [28, 72])}
 <aside>השיעור הבא: לחבר — עסקה שנחתמת ב-CRM פותחת פרויקט בכלי העבודה, דרך Make.</aside>
@@ -562,11 +604,11 @@ S["sources"] = f'''<section id="sources">
 {head("מקורות", "מאיפה כל מה שבמצגת", "ts")}
 {table(["מקור", "מה נלקח ממנו"], [
  ["שלושת החשבונות שבנינו, 1–2 בדצמבר 2026", "כל הצילומים, המלכודות, ודירוג שלוש המערכות בארבע העבודות"],
- ["אתרים רשמיים, נבדקו 3 בדצמבר 2026", "HubSpot (מודולים) · monday CRM · monday service · Asana (מוצרים) · Pipedrive · Salesforce · NetSuite · SAP (הגדרת ERP) · Priority"],
- ["לא אומת", "שיוך Zoho, Dynamics, ClickUp, Airtable, Jira, Trello, Zendesk, Freshdesk, ServiceNow, Odoo; שורות הציר; סימני הצורך ב-ERP; מחירים"],
+ ["אתרים רשמיים, נבדקו 3 בדצמבר 2026", "HubSpot (מודולים) · monday CRM · monday service · Asana (מוצרים) · Pipedrive · Salesforce · NetSuite · SAP (הגדרת ERP) · Priority · כוורת · Fireberry · Origami · CallMarker · GoHighLevel"],
+ ["לא אומת", "המעבר מ-Powerlink ל-Fireberry ורכישתה בידי Priority (מקורות משניים); שיוך Zoho, Dynamics, ClickUp, Airtable, Jira, Trello, Zendesk, Freshdesk, ServiceNow, Odoo; שורות הציר; סימני הצורך ב-ERP; מחירים"],
  ["לא נבדק בפועל", "monday service, Asana Service / Client Management, Gantt ב-monday, Service Hub מעבר לכרטיסים"],
 ], [30, 70])}
-<p class="cap">חריגה מתקציב המחקר: תשע קריאות של תיעוד רשמי במקום חמש, כי המצגת מכסה שמונה מוצרים.</p>
+<p class="cap">חריגה מתקציב המחקר: 15 עמודים רשמיים במקום חמישה, כי המצגת מכסה שלוש-עשרה מערכות.</p>
 <aside>לפי כללי הקורס: כל טענה מסומנת — נבדקה בעצמנו, אומתה מול מקור, או לא אומתה.</aside>
 </section>'''
 
@@ -575,7 +617,7 @@ ORDER = ["cover", "wrong-q", "four-jobs", "three-ways", "map",
          "part-hubspot", "h-approach", "h-lead", "h-pipeline", "h-deal", "h-service", "h-trap", "h-sum",
          "part-asana", "a-approach", "a-critical", "a-conflict", "a-portfolio", "a-service", "a-sum",
          "part-jobs", "job-leads", "job-sales", "job-projects", "job-service", "decide", "our-three", "combine",
-         "part-market", "categories", "pipedrive-sf", "spectrum",
+         "part-market", "categories", "pipedrive-sf", "israel", "israel-why", "callmarker", "spectrum",
          "part-erp", "erp-what", "erp-modules", "crm-erp", "order-cash", "erp-when", "blur",
          "checklist", "anchors", "exercise", "interview", "summary", "sources"]
 SECTIONS = {
@@ -584,7 +626,7 @@ SECTIONS = {
     "s3": {"description": "HubSpot: הלקוח במרכז", "start": "part-hubspot"},
     "s4": {"description": "Asana: העבודה במרכז", "start": "part-asana"},
     "s5": {"description": "ארבע העבודות אחת-אחת, איך מחליטים ואיך משלבים", "start": "part-jobs"},
-    "s6": {"description": "המפה הרחבה: Pipedrive, Salesforce וקטגוריות השוק", "start": "part-market"},
+    "s6": {"description": "המפה הרחבה: קטגוריות השוק, Pipedrive, Salesforce והמערכות הישראליות", "start": "part-market"},
     "s7": {"description": "ERP: תיאוריה, מודולים, ההבדל מ-CRM", "start": "part-erp"},
     "s8": {"description": "שאלות לפני בחירה, עוגנים, תרגיל וסיכום", "start": "checklist"},
 }

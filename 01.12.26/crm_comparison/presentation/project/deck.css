@@ -87,6 +87,7 @@ section.dark { background: var(--ink); color: var(--ground); }
 section.dark .t, section.dark .display { color: var(--ground); }
 section.dark .lead, section.dark .body { color: var(--on-dark-muted); }
 section.dark .eyebrow { color: var(--accent); }
+section.dark .lead .strong, section.dark .body .strong { color: var(--ground); }
 section.dark .card .body { color: var(--ink-muted); }
 section.dark .card .ct { color: var(--ink); }
 
