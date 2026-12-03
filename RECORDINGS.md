@@ -1,6 +1,6 @@
 # הקלטות הקורס
 
-לכל שיעור שני קישורים: צילום המרצה והשיעור עם המצגות ושיתוף המסך. הצפייה אינה דורשת קוד.
+לכל שיעור שעיבודו הסתיים שני קישורים: צילום המרצה והשיעור עם המצגות ושיתוף המסך. הקלטה שעדיין בעיבוד מופיעה עם קישור שיתוף. הצפייה אינה דורשת קוד.
 
 | תאריך השיעור | צילום המרצה | השיעור והמסך | פרטי ההקלטה |
 | --- | --- | --- | --- |
@@ -24,3 +24,4 @@
 | שיעור 24.11.2026 | [צפייה במרצה](https://zoom.us/rec/play/kqGH2E1eGWU0quMC8Bi7H7XlI3FSYf_hvMdpsGP08O4HPKPkItyKn9lxThJJc8KmuokXeAPLow3-XOen.crLiiSQQZIol3A_4?autoplay=true) | [צפייה בשיעור](https://zoom.us/rec/play/T2S9W23ruhOffMHJ2Q_38unVEcIE3kFx__-pClTQUodKXZCZpvJxyPX0BMInt6neffs1WCXmZA-qk-pq.jua-jlDBu2LMc_Ca?autoplay=true) | [כל הקישורים](24.11.26/RECORDING.md) |
 | שיעור 26.11.2026 | [צפייה במרצה](https://zoom.us/rec/play/__6LIVHl_eT73sXs3CSFriAQf3_6U_AUB7d69zmQmijwIhizqfJJCC5OAZqth_8maDVm9Rbw593WZ9QU.n55cAV0Kx90j32sc?autoplay=true) | [צפייה בשיעור](https://zoom.us/rec/play/tnjt7tlRsLsRLAnibxHFXlKZREavzfcLFLR6KMyK0hzGuY0LAmuktlicIvVACQtDATVzKLir0szxdQL6.lEmVl2xWHZzSjvvw?autoplay=true) | [כל הקישורים](26.11.26/RECORDING.md) |
 | שיעור 01.12.2026 | [צפייה במרצה](https://zoom.us/rec/play/QIZ5GsYb8y7xLqhnqEpyO6J9CpKZNUWnDaROKk4tg_s_GdMe4Y1ZJGFba4Poog70kcrXahxPK-0iAu3n.Ghv4pDRIX-XApPNg?autoplay=true) | [צפייה בשיעור](https://zoom.us/rec/play/kU5ZHVfJllD_m2H1XhBgQJcKtoH_DH5JrlYxat1MkMQzFazTH5IodPtiX_gdm7Q2KF2JQeKTCJOVwTEm.B-0E3d-ekdqIfqsb?autoplay=true) | [כל הקישורים](01.12.26/RECORDING.md) |
+| שיעור 03.12.2026 | [הקלטה בעיבוד](https://zoom.us/rec/share/oRgjrxP70ganCSHlmkr_cjFNFnQCGlCtU_siZw1xtd7Y3PjDKVVr-hFaxQciGSc_.J9B1h1Ij9_YD52IU) | ממתין לסיום העיבוד | [פרטי ההקלטה](03.12.26/RECORDING.md) |
