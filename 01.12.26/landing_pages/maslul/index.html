@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מסלול — נסיעת מבחן וטרייד-אין · BMW X5 · BMW X7 · Mercedes-Benz eSprinter</title>
+<meta name="description" content="יבואן רכב בדיוני לצורכי הדגמה בקורס A638. קבעו נסיעת מבחן וקבלו הערכה לרכב שלכם.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+  /* מסלול — מתוך מערכת העיצוב */
+  :root {
+    --ground: #F4F4F1; --surface: #FCFCFA; --ink: #15191F; --ink-muted: #565E68;
+    --brand: #1B3A5C; --brand-tint: #DCE5EF; --accent: #F26B1D; --accent-ink: #2B1204;
+    --line: #D7DBDF; --danger: #B3412F; --on-brand-muted: #C9D6E4;
+    --font-display: "Heebo", "Arial Hebrew", Arial, sans-serif;
+    --font-sans: "Assistant", "Arial Hebrew", Arial, sans-serif;
+  }
+  /* מוטיב הנתיב: פסי כביש מקווקווים בתחתית הגיבור */
+  .hero::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 18px; height: 6px;
+    background: repeating-linear-gradient(90deg, var(--accent) 0 48px, transparent 48px 96px);
+    opacity: .85; pointer-events: none;
+  }
+  .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .model .price { font-family: var(--font-display); font-weight: 800; font-size: 24px; color: var(--ink); margin-top: 8px; }
+  @media (max-width: 860px) { .models { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/maslul/">מסלול</a>
+    <a class="tel" href="tel:+97235550200">03-555-0200</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">יבוא ושיווק רכב · נסיעת מבחן · טרייד-אין</p>
+        <h1>נסיעת מבחן היום. הצעה על הרכב הישן — באותה שיחה.</h1>
+        <p class="lead">בחרו דגם, ספרו לנו על הרכב הנוכחי שלכם, ונחזור עם מועד לנסיעת מבחן והערכת שמאי ראשונית לטרייד-אין.</p>
+        <ul class="points">
+          <li>שלושה דגמים זמינים לנסיעת מבחן: BMW X5 · BMW X7 · Mercedes-Benz eSprinter</li>
+          <li>הערכת טרייד-אין לפי יצרן, שנה, קילומטראז׳ ויד</li>
+          <li>אבזור לפני מסירה: מיגון, מולטימדיה, וו גרירה</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>קבעו נסיעת מבחן</h2>
+        <p class="sub">נחזור אליכם עם מועד והערכה.</p>
+        <form data-business="maslul" data-thanks="קיבלנו. נציג מכירות יחזור אליכם לתיאום נסיעת מבחן.">
+          <div class="row">
+            <label>שם מלא<input name="name" required autocomplete="name"></label>
+            <label>טלפון<input name="phone" type="tel" required autocomplete="tel" placeholder="050-0000000"></label>
+          </div>
+          <label>אימייל<input name="email" type="email" required autocomplete="email"></label>
+          <label>הדגם שמעניין אתכם
+            <select name="model" required>
+              <option value="">בחרו…</option>
+              <option>BMW X5</option><option>BMW X7</option><option>Mercedes-Benz eSprinter</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>יש לכם רכב לטרייד-אין?</legend>
+            <div class="chips">
+              <label><input type="radio" name="has_tradein" value="כן" required data-toggle="#tradein">כן</label>
+              <label><input type="radio" name="has_tradein" value="לא">לא</label>
+            </div>
+          </fieldset>
+          <div class="sub-fields" id="tradein" hidden>
+            <div class="row">
+              <label>יצרן<input name="tradein_make" placeholder="למשל יונדאי"></label>
+              <label>דגם<input name="tradein_model" placeholder="למשל i30"></label>
+            </div>
+            <div class="row">
+              <label>שנת ייצור<input name="tradein_year" inputmode="numeric" placeholder="2019"></label>
+              <label>קילומטראז׳<input name="tradein_km" inputmode="numeric" placeholder="76,000"></label>
+            </div>
+            <div class="row">
+              <label>יד
+                <select name="tradein_hand"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4 ומעלה</option></select>
+              </label>
+              <label>מצב הרכב
+                <select name="tradein_condition"><option value="">—</option><option>מצוין</option><option>טוב</option><option>סביר</option><option>דורש תיקון</option></select>
+              </label>
+            </div>
+          </div>
+          <div class="hp" aria-hidden="true"><label>אתר<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">קבעו לי נסיעת מבחן</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="legal">בשליחה אתם מאשרים שניצור איתכם קשר בנוגע לפנייה.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>הדגמים</h2>
+      <div class="models">
+        <div class="tile model"><h3 dir="ltr">BMW X5</h3><p>רכב שטח יוקרתי, חמישה מושבים.</p><p class="price">מחיר לפי הצעה</p></div>
+        <div class="tile model"><h3 dir="ltr">BMW X7</h3><p>שבעה מושבים לנסיעות ארוכות.</p><p class="price">מחיר לפי הצעה</p></div>
+        <div class="tile model"><h3 dir="ltr">Mercedes-Benz eSprinter</h3><p>ואן חשמלי לציים ולעסקים.</p><p class="price">מחיר לפי הצעה</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><span class="demo">עסק בדיוני.</span> דף הדגמה לקורס A638 — היבואן בדיוני ואינו קשור ליצרנים, ואין להשאיר כאן פרטים אמיתיים. הלידים נשלחים לתרחיש ב-Make ומשם ל-HubSpot.</p>
+  </div>
+</footer>
+<script src="/assets/form.js" defer></script>
+</body>
+</html>

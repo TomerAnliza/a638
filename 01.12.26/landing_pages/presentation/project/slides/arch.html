@@ -1,0 +1,26 @@
+<section id="arch">
+<div class="head">
+<p class="eyebrow">‫המבנה‬</p>
+<h2 class="t">‫ליד אחד, חמש תחנות‬</h2>
+</div>
+<div class="funnel">
+<p class="step">‫טופס בדף‬</p>
+<x-shape kind="arrow-left" class="arrow"></x-shape>
+<p class="step">‫api/lead‬</p>
+<x-shape kind="arrow-left" class="arrow"></x-shape>
+<p class="step">‫webhook‬</p>
+<x-shape kind="arrow-left" class="arrow"></x-shape>
+<p class="step win">‫נתב + מסננים‬</p>
+<x-shape kind="arrow-left" class="arrow"></x-shape>
+<p class="step">‫CRM‬</p>
+</div>
+<table class="tb">
+<tr><th style="width:30%; text-align:right">‫איפה‬</th><th style="width:52%; text-align:right">‫מה קורה בה‬</th><th style="width:18%; text-align:right">‫תחנה‬</th></tr>
+<tr><td>‫assets/form.js‬</td><td>‫הגולש ממלא, הדפדפן שולח JSON עם מזהה העסק‬</td><td>‫טופס‬</td></tr>
+<tr><td>‫api/lead.js ב-Vercel‬</td><td>‫שדות חובה, מלכודת לבוטים, טלפון בפורמט E.164, ערכים פנימיים ל-HubSpot‬</td><td>‫פונקציית שרת‬</td></tr>
+<tr><td>‫Make, מודול 1‬</td><td>‫כתובת אחת שמקבלת את כל העסקים‬</td><td>‫webhook‬</td></tr>
+<tr class="hl"><td>‫Make, מודול 2‬</td><td>‫ארבעה מסלולים, ומסנן על business בכל אחד‬</td><td>‫נתב‬</td></tr>
+<tr><td>‫monday · HubSpot · Asana‬</td><td>‫פריט, איש קשר ועסקה, או משימה‬</td><td>‫יעד‬</td></tr>
+</table>
+<aside>התחנה המעניינת היא הנתב: תרחיש אחד לכל העסקים. בתוכנית החינמית של Make מותרים שני תרחישים פעילים בלבד, ולכן זו לא רק אלגנטיות.</aside>
+</section>

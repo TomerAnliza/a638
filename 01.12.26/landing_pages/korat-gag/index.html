@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קורת גג — תיווך נדל״ן בכפר סבא, רעננה והוד השרון</title>
+<meta name="description" content="משרד תיווך בדיוני לצורכי הדגמה בקורס A638. השאירו פרטים ומתווך יחזור אליכם.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+  /* קורת גג נדל״ן — מתוך מערכת העיצוב */
+  :root {
+    --ground: #F3F5F4; --surface: #FBFCFC; --ink: #18242E; --ink-muted: #52626C;
+    --brand: #1F5E5B; --brand-tint: #D6E5E2; --accent: #E3A13B; --accent-ink: #3A2608;
+    --line: #D3DCDA; --danger: #B3412F; --on-brand-muted: #CFE2DE;
+    --font-display: "Rubik", "Arial Hebrew", Arial, sans-serif;
+    --font-sans: "Assistant", "Arial Hebrew", Arial, sans-serif;
+  }
+  /* מוטיב הגג: קווי גג עדינים בפינת הגיבור */
+  .hero::after {
+    content: ""; position: absolute; left: -60px; bottom: -40px; width: 420px; height: 260px;
+    background: linear-gradient(135deg, transparent 49%, rgba(243,245,244,.12) 50%, transparent 56%),
+                linear-gradient(45deg, transparent 49%, rgba(243,245,244,.12) 50%, transparent 56%);
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/korat-gag/">קורת גג</a>
+    <a class="tel" href="tel:+97295550100">09-555-0100</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">תיווך נדל״ן · כפר סבא · רעננה · הוד השרון</p>
+        <h1>הדירה הבאה שלכם מתחילה בשיחה אחת</h1>
+        <p class="lead">קונים, מוכרים או משכירים? ספרו לנו מה אתם מחפשים, ומתווך מהאזור שלכם יחזור אליכם עוד היום — עם נכסים שמתאימים, לא עם רשימה.</p>
+        <ul class="points">
+          <li>מתווך אחד מלווה אתכם מהשיחה הראשונה ועד החתימה</li>
+          <li>נכסים בבלעדיות שלא תמצאו באתרים</li>
+          <li>תיאום סיורים לפי הזמן שלכם, גם בערב</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>נחזור אליכם היום</h2>
+        <p class="sub">שתי דקות, בלי התחייבות.</p>
+        <form data-business="korat-gag" data-thanks="קיבלנו. מתווך מהאזור שבחרתם יתקשר אליכם בשעות הקרובות.">
+          <div class="row">
+            <label>שם מלא<input name="name" required autocomplete="name"></label>
+            <label>טלפון<input name="phone" type="tel" required autocomplete="tel" placeholder="050-0000000"></label>
+          </div>
+          <label>אימייל <span class="opt">(לא חובה)</span><input name="email" type="email" autocomplete="email"></label>
+          <fieldset>
+            <legend>מה אתם מחפשים?</legend>
+            <div class="chips">
+              <label><input type="radio" name="intent" value="קנייה" required>לקנות</label>
+              <label><input type="radio" name="intent" value="שכירות">לשכור</label>
+              <label><input type="radio" name="intent" value="מכירת נכס">למכור נכס</label>
+              <label><input type="radio" name="intent" value="השכרת נכס">להשכיר נכס</label>
+            </div>
+          </fieldset>
+          <div class="row">
+            <label>אזור
+              <select name="area" required>
+                <option value="">בחרו…</option>
+                <option>כפר סבא</option><option>רעננה</option><option>הוד השרון</option><option>אחר</option>
+              </select>
+            </label>
+            <label>תקציב <span class="opt">(לא חובה)</span>
+              <select name="budget">
+                <option value="">—</option>
+                <option>עד 2 מיליון ₪</option><option>2 עד 3 מיליון ₪</option><option>3 עד 4 מיליון ₪</option><option>מעל 4 מיליון ₪</option>
+                <option>שכירות עד 6,000 ₪</option><option>שכירות מעל 6,000 ₪</option>
+              </select>
+            </label>
+          </div>
+          <label>משהו שחשוב לנו לדעת? <span class="opt">(לא חובה)</span><textarea name="notes" placeholder="מספר חדרים, קומה, חניה, מועד כניסה…"></textarea></label>
+          <div class="hp" aria-hidden="true"><label>אתר<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">שלחו — מתווך יחזור אליכם</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="legal">בשליחה אתם מאשרים שניצור איתכם קשר בנוגע לפנייה.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>איך זה עובד</h2>
+      <div class="grid3">
+        <div class="tile"><h3>1. שיחת היכרות</h3><p>מבינים מה אתם מחפשים, באיזה תקציב ועד מתי.</p></div>
+        <div class="tile"><h3>2. סיור בנכסים</h3><p>שלושה עד חמישה נכסים שנבחרו בשבילכם — לא עשרים.</p></div>
+        <div class="tile"><h3>3. משא ומתן וחתימה</h3><p>אנחנו ליד השולחן עד שהמפתח אצלכם.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><span class="demo">עסק בדיוני.</span> דף הדגמה לקורס A638 — אין להשאיר כאן פרטים אמיתיים. הלידים נשלחים לתרחיש ב-Make ומשם ל-monday.</p>
+  </div>
+</footer>
+<script src="/assets/form.js" defer></script>
+</body>
+</html>

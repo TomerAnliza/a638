@@ -1,0 +1,7 @@
+<section id="t410" class="dark">
+<p class="eyebrow">‫מלכודת 1‬</p>
+<h2 class="t">‫410: «There is no scenario listening for this webhook»‬</h2>
+<p class="lead">‫יצרנו webhook דרך ה-API ושלחנו אליו ליד. Make החזיר 410 <span class="strong">ולא שמר כלום</span>. כתובת בלי תרחיש מאזין דוחה את הבקשה.‬</p>
+<p class="verdict">‫‫הכלל: קודם תרחיש שהמודול הראשון שלו הוא ה-webhook, ורק אחר כך שולחים.‬‬</p>
+<aside>זה גם מסביר למה ליד שנשלח כשהתרחיש כבוי כן נשמר בתור: יש תרחיש, הוא רק לא פעיל. ליד ל-webhook בלי תרחיש בכלל — אבד.</aside>
+</section>

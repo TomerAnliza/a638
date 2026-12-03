@@ -1,0 +1,119 @@
+/* מצפן — tokens from the design system (light theme) */
+:root {
+  --ground: #F1F2F4;
+  --surface: #FAFBFC;
+  --ink: #16181D;
+  --ink-muted: #4E5560;
+  --brand: #1F2A44;
+  --brand-tint: #DDE3EE;
+  --accent: #F2C14E;
+  --accent-ink: #2B2005;
+  --line: #D3D7DE;
+  --option-a: #5B45C9;
+  --option-b: #E07A3F;
+  --option-c: #17796D;
+  --success: #2E7A4C;
+  --danger: #B23A2A;
+  --on-dark-muted: #B8C2D6;
+}
+
+/* Slides ignores `direction`: every row is row-reverse, and text lines carry RLE/PDF marks */
+section {
+  box-sizing: border-box;
+  padding: 128px;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: 'Heebo', 'Arial Hebrew', Arial, sans-serif;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* type scale: 104 / 72 / 48 / 34 / 30 / 24 */
+.eyebrow { font-size: 26px; line-height: 32px; font-weight: 700; color: var(--brand); }
+.display { font-size: 104px; line-height: 112px; font-weight: 800; }
+.t { font-size: 72px; line-height: 80px; font-weight: 800; color: var(--ink); }
+.ts { font-size: 48px; line-height: 56px; font-weight: 700; color: var(--ink); }
+.ct { font-size: 34px; line-height: 42px; font-weight: 700; color: var(--ink); }
+.lead { font-size: 36px; line-height: 50px; color: var(--ink-muted); }
+.body { font-size: 30px; line-height: 44px; color: var(--ink-muted); }
+.cap { font-size: 24px; line-height: 32px; color: var(--ink-muted); }
+.strong { color: var(--ink); font-weight: 700; }
+.head { display: flex; flex-direction: column; gap: 8px; }
+
+/* cards */
+.cards { display: flex; flex-direction: row-reverse; flex-wrap: wrap; gap: 32px; }
+.cards .card { flex: 1 1 0; min-width: 0; }
+.cards.c2 .card { flex: 1 1 40%; }
+.card { box-sizing: border-box; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.card.hl { background: var(--brand-tint); border: 2px solid var(--brand-tint); }
+.card.oa { border-top: 12px solid var(--option-a); }
+.card.ob { border-top: 12px solid var(--option-b); }
+.card.oc { border-top: 12px solid var(--option-c); }
+.card .num { font-size: 72px; line-height: 76px; font-weight: 800; color: var(--brand); }
+.card .en { font-size: 24px; line-height: 30px; color: var(--brand); font-weight: 700; }
+.tag { align-self: flex-end; margin: 0; padding: 4px 16px; border-radius: 4px; background: var(--accent); color: var(--accent-ink); font-size: 24px; line-height: 32px; font-weight: 700; }
+.tag.bad { background: var(--danger); color: var(--surface); }
+.tag.ok { background: var(--success); color: var(--surface); }
+.tag.mid { background: var(--line); color: var(--ink); }
+.tag.oa { background: var(--option-a); color: var(--surface); }
+.tag.ob { background: var(--option-b); color: var(--ink); }
+.tag.oc { background: var(--option-c); color: var(--surface); }
+
+/* verdict strip */
+.verdict { margin: 0; padding: 20px 32px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-size: 34px; line-height: 46px; font-weight: 700; }
+
+/* screenshot slides: text column on the right, picture on the left; a band in the option's color */
+section.shot { flex-direction: row-reverse; align-items: center; gap: 48px; }
+.side { width: 440px; flex: none; display: flex; flex-direction: column; gap: 24px; }
+.shotimg { width: 1176px; height: 620px; object-fit: contain; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(22, 24, 29, 0.16); }
+.oa .shotimg, .oa .figimg { border-top: 12px solid var(--option-a); }
+.ob .shotimg, .ob .figimg { border-top: 12px solid var(--option-b); }
+.oc .shotimg, .oc .figimg { border-top: 12px solid var(--option-c); }
+.oa .eyebrow { color: var(--option-a); }
+.oc .eyebrow { color: var(--option-c); }
+.pair { display: flex; flex-direction: row-reverse; gap: 64px; }
+.fig { width: 800px; display: flex; flex-direction: column; gap: 16px; }
+.figimg { width: 800px; height: 430px; object-fit: contain; background: var(--surface); border: 2px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(22, 24, 29, 0.16); }
+
+/* part openers and statement slides */
+section.part { background: var(--brand); color: var(--ground); justify-content: flex-end; }
+section.part .eyebrow { color: var(--accent); }
+section.part .display { color: var(--ground); width: 1100px; align-self: flex-end; }
+section.part .lead { color: var(--on-dark-muted); width: 1100px; align-self: flex-end; }
+.fork { position: absolute; left: 0; top: 0; width: 560px; height: 1080px; }
+section.dark { background: var(--ink); color: var(--ground); }
+section.dark .t, section.dark .display { color: var(--ground); }
+section.dark .lead, section.dark .body { color: var(--on-dark-muted); }
+section.dark .eyebrow { color: var(--accent); }
+section.dark .lead .strong, section.dark .body .strong { color: var(--ground); }
+section.dark .card .body { color: var(--ink-muted); }
+section.dark .card .ct { color: var(--ink); }
+
+/* tables */
+table.tb { width: 100%; font-size: 28px; color: var(--ink); }
+tr.hl { background: var(--brand-tint); }
+
+/* flow strip */
+.funnel { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 16px; align-items: center; flex-wrap: wrap; }
+.step { margin: 0; padding: 14px 24px; border-radius: 4px; background: var(--surface); border: 2px solid var(--line); font-size: 28px; line-height: 36px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.step.win { background: var(--brand); border: 2px solid var(--brand); color: var(--ground); }
+.arrow { width: 36px; height: 20px; flex: none; background: var(--accent); }
+
+/* gentle arrival */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+.card, .fig { animation: rise 420ms ease-out both; }
+.cards .card:nth-child(2), .pair .fig:nth-child(2) { animation-delay: 120ms; }
+.cards .card:nth-child(3) { animation-delay: 240ms; }
+.cards .card:nth-child(4) { animation-delay: 360ms; }
+
+/* תוספות למצגת «לידים מדפי נחיתה»: קוד, נתיב מסך, וצבעי ארבעת היעדים */
+.code { margin: 0; padding: 24px 32px; border-radius: 10px; background: var(--ink); color: var(--ground); font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 26px; line-height: 38px; text-align: left; }
+.code .k { color: var(--accent); }
+.path { margin: 0; padding: 16px 24px; border-radius: 10px; background: var(--brand-tint); color: var(--brand); font-size: 28px; line-height: 40px; font-weight: 700; }
+.ltr { text-align: left; }
+.card.od { border-top: 12px solid var(--brand); }
+.tag.od { background: var(--brand); color: var(--surface); }
+.od .shotimg, .od .figimg { border-top: 12px solid var(--brand); }
+section.shot .side .body { font-size: 28px; line-height: 40px; }

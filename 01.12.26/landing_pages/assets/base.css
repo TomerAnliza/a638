@@ -1,0 +1,84 @@
+/* בסיס משותף. כל דף מגדיר את הצבעים והגופנים שלו במשתנים, מתוך מערכת העיצוב של העסק. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0; }
+a { color: var(--brand); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+/* ראש הדף */
+.top { padding: 20px 0; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 26px; color: var(--brand); text-decoration: none; }
+.top .tel { font-weight: 700; color: var(--ink); text-decoration: none; direction: ltr; }
+
+/* גיבור: טקסט מימין, טופס משמאל; בטלפון — אחד מתחת לשני */
+.hero { background: var(--brand); color: var(--ground); padding: 56px 0 64px; position: relative; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; position: relative; }
+.eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .02em; margin: 0 0 12px; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); font-weight: 800; }
+.hero .lead { font-size: 21px; color: var(--on-brand-muted); margin: 18px 0 28px; max-width: 34em; }
+.points { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.points li { padding-right: 30px; position: relative; }
+.points li::before { content: ""; position: absolute; right: 0; top: .55em; width: 14px; height: 14px; border-radius: 3px; background: var(--accent); }
+
+/* הטופס */
+.card { background: var(--surface); color: var(--ink); border-radius: 14px; padding: 28px; box-shadow: 0 18px 48px rgba(0, 0, 0, .18); }
+.card h2 { font-size: 26px; margin-bottom: 4px; }
+.card .sub { color: var(--ink-muted); margin: 0 0 18px; font-size: 16px; }
+form { display: grid; gap: 14px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+label { display: grid; gap: 4px; font-weight: 600; font-size: 15px; }
+label .opt { font-weight: 400; color: var(--ink-muted); }
+input, select, textarea {
+  font: inherit; font-size: 17px; color: var(--ink);
+  background: var(--ground); border: 2px solid var(--line); border-radius: 8px; padding: 10px 12px; width: 100%;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brand); }
+input[type="tel"], input[type="email"] { direction: ltr; text-align: right; }
+textarea { min-height: 84px; resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips label { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; background: var(--ground); border: 2px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.chips input { width: auto; accent-color: var(--brand); }
+.chips label:has(input:checked) { border-color: var(--brand); background: var(--brand-tint); }
+.sub-fields { display: grid; gap: 12px; padding: 14px; border-radius: 10px; background: var(--brand-tint); }
+.sub-fields[hidden] { display: none; }
+.hp { position: absolute; right: -9999px; width: 1px; height: 1px; overflow: hidden; }
+button[type="submit"] {
+  font: inherit; font-weight: 800; font-size: 19px; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px; padding: 14px;
+}
+button[type="submit"]:disabled { opacity: .6; cursor: wait; }
+.status { min-height: 1.4em; margin: 0; font-size: 15px; color: var(--ink-muted); }
+.status.bad { color: var(--danger); font-weight: 600; }
+.legal { font-size: 13px; color: var(--ink-muted); margin: 0; }
+.thanks { padding: 24px 0; text-align: center; }
+.thanks h2 { font-size: 30px; color: var(--brand); margin-bottom: 8px; }
+
+/* מקטעים מתחת לגיבור */
+section.band { padding: 56px 0; }
+section.band h2 { font-size: 32px; margin-bottom: 24px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.tile { background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 22px; }
+.tile h3 { font-size: 21px; margin-bottom: 6px; color: var(--brand); }
+.tile p { margin: 0; color: var(--ink-muted); }
+footer { border-top: 2px solid var(--line); padding: 24px 0 40px; color: var(--ink-muted); font-size: 14px; }
+footer .demo { font-weight: 700; color: var(--danger); }
+
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .grid3 { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .row { grid-template-columns: 1fr; }
+  .card { padding: 20px; }
+}

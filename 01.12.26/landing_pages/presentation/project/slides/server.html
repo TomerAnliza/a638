@@ -1,0 +1,14 @@
+<section id="server">
+<div class="head">
+<p class="eyebrow">‫api/lead.js‬</p>
+<h2 class="t">‫מה עושה פונקציית השרת‬</h2>
+</div>
+<div class="cards">
+<div class="card od"><h3 class="ct">‫מסננת‬</h3><p class="body">‫מקבלת רק את השדות שמוגדרים לעסק, ומחזירה 400 אם חסר שדה חובה.‬</p></div>
+<div class="card od"><h3 class="ct">‫מפילה בוטים‬</h3><p class="body">‫שדה website מוסתר. אדם לא רואה אותו; בוט שממלא אותו מקבל «הצלחה», ושום דבר לא נשלח.‬</p></div>
+<div class="card od"><h3 class="ct">‫מנרמלת‬</h3><p class="body">‫טלפון ל-E.164, ובמסלול גם תרגום לערכים הפנימיים של HubSpot.‬</p></div>
+<div class="card od"><h3 class="ct">‫מסתירה‬</h3><p class="body">‫הכתובת של Make במשתנה סביבה. בלי המשתנה: מדפיסה ללוג ולא שולחת.‬</p></div>
+</div>
+<p class="code ltr">{ "business": "maslul", "crm": "hubspot",<br>  "lead": { "name": "…", "phone_e164": "+972525550177", "hs": {…} },<br>  "tracking": { "utm_source": "class-demo", "page": "/maslul/" } }</p>
+<aside>המבנה שמגיע ל-Make זהה לכל העסקים: business, crm, lead, tracking ו-submitted_at. זה מה שמאפשר נתב אחד עם מסנן על שדה אחד.</aside>
+</section>

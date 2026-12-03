@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סלע ואורן — משרד עורכי דין · דיני משפחה ומקרקעין</title>
+<meta name="description" content="משרד עורכי דין בדיוני לצורכי הדגמה בקורס A638. השאירו פרטים לפגישת ייעוץ ראשונית.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800&family=Assistant:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+  /* סלע ואורן — אבן אפורה, ירוק אורן עמוק ונגיעת פליז */
+  :root {
+    --ground: #F3F2EE; --surface: #FBFAF8; --ink: #1B1F1D; --ink-muted: #56605B;
+    --brand: #23362F; --brand-tint: #DCE4DF; --accent: #C49A4A; --accent-ink: #2A1F08;
+    --line: #D8D9D3; --danger: #A8402F; --on-brand-muted: #C9D5CE;
+    --font-display: "Frank Ruhl Libre", "Times New Roman", serif;
+    --font-sans: "Assistant", "Arial Hebrew", Arial, sans-serif;
+  }
+  /* מוטיב הסלע: שכבות אבן אלכסוניות בפינת הגיבור */
+  .hero::after {
+    content: ""; position: absolute; left: 0; bottom: 0; width: 360px; height: 200px;
+    background: linear-gradient(160deg, transparent 55%, rgba(243,242,238,.08) 56%),
+                linear-gradient(170deg, transparent 70%, rgba(243,242,238,.06) 71%);
+    pointer-events: none;
+  }
+  /* רשימת השירותים בתחום שנבחר — מתעדכנת בצד הלקוח */
+  .areas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .areas ul { margin: 8px 0 0; padding-inline-start: 18px; color: var(--ink-muted); }
+  @media (max-width: 860px) { .areas { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/sela-oren/">סלע ואורן</a>
+    <a class="tel" href="tel:+97235550400">03-555-0400</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">משרד עורכי דין · דיני משפחה · מקרקעין</p>
+        <h1>שיחה ראשונה עם עורך דין, לפני שחותמים על משהו</h1>
+        <p class="lead">גירושין, צוואה, עסקת דירה או חוזה שכירות: ספרו לנו במה מדובר, ונחזור אליכם לתיאום פגישת ייעוץ ראשונית. הפרטים נשמרים חסויים.</p>
+        <ul class="points">
+          <li>עורך דין אחד מלווה את התיק מהפגישה הראשונה</li>
+          <li>הצעת שכר טרחה כתובה כבר אחרי פגישת הייעוץ</li>
+          <li>פגישות במשרד או בשיחת וידאו</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>תיאום פגישת ייעוץ</h2>
+        <p class="sub">נחזור אליכם בהקדם, בדרך כלל באותו יום עבודה.</p>
+        <form data-business="sela-oren" data-thanks="קיבלנו את הפנייה. עורך דין מהמשרד יחזור אליכם לתיאום פגישת ייעוץ.">
+          <div class="row">
+            <label>שם מלא<input name="name" required autocomplete="name"></label>
+            <label>טלפון<input name="phone" type="tel" required autocomplete="tel" placeholder="050-0000000"></label>
+          </div>
+          <label>אימייל <span class="opt">(לא חובה)</span><input name="email" type="email" autocomplete="email"></label>
+          <fieldset>
+            <legend>באיזה תחום?</legend>
+            <div class="chips">
+              <!-- הערכים זהים לתוויות בעמודת «תחום» בלוח monday, כדי שהמיפוי ב-Make יהיה ישיר -->
+              <label><input type="radio" name="area" value="דיני משפחה" required>דיני משפחה</label>
+              <label><input type="radio" name="area" value="מקרקעין">מקרקעין</label>
+              <label><input type="radio" name="area" value="לא ברור / אחר">לא בטוחים</label>
+            </div>
+          </fieldset>
+          <label>השירות המבוקש
+            <!-- גם כאן: אותן תוויות בדיוק כמו בעמודת «שירות מבוקש» -->
+            <select name="service" required>
+              <option value="">בחרו…</option>
+              <optgroup label="דיני משפחה">
+                <option>הסכם גירושין</option><option>משמורת ומזונות</option><option>שינוי דמי מזונות</option>
+                <option>הסכם ממון</option><option>צוואה וירושה</option>
+              </optgroup>
+              <optgroup label="מקרקעין">
+                <option>עסקת מכר או רכישה</option><option>חוזה שכירות</option><option>מיסוי מקרקעין</option><option>קבוצת רכישה</option>
+              </optgroup>
+              <option>אחר</option>
+            </select>
+          </label>
+          <label>פרטי הפנייה <span class="opt">(לא חובה)</span><textarea name="details" maxlength="2000" placeholder="בקצרה: מה קרה, ויש מועד שחשוב לעמוד בו?"></textarea></label>
+          <div class="hp" aria-hidden="true"><label>אתר<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">שלחו — נחזור לתיאום פגישה</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="legal">בשליחה אתם מאשרים שניצור איתכם קשר בנוגע לפנייה. אין בשליחת הטופס משום ייעוץ משפטי.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>במה אנחנו מטפלים</h2>
+      <div class="areas">
+        <div class="tile"><h3>דיני משפחה</h3>
+          <ul><li>הסכם גירושין</li><li>משמורת ומזונות, ושינוי דמי מזונות</li><li>הסכם ממון</li><li>צוואה וירושה</li></ul></div>
+        <div class="tile"><h3>מקרקעין</h3>
+          <ul><li>עסקת מכר או רכישה</li><li>חוזה שכירות</li><li>מיסוי מקרקעין</li><li>קבוצת רכישה</li></ul></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><span class="demo">עסק בדיוני.</span> דף הדגמה לקורס A638 — המשרד בדיוני, ואין להשאיר כאן פרטים אמיתיים. הפניות נשלחות לתרחיש ב-Make ומשם ללוח «פניות ולידים» ב-monday.</p>
+  </div>
+</footer>
+<script src="/assets/form.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ממדי העתיד — שיפוצים, מטבחים, חדרי רחצה וממ״דים</title>
+<meta name="description" content="קבלן שיפוצים בדיוני לצורכי הדגמה בקורס A638. השאירו פרטים לפגישת תכנון.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&family=Assistant:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+  /* ממדי העתיד — מתוך מערכת העיצוב */
+  :root {
+    --ground: #F2F0EB; --surface: #FBFAF7; --ink: #1A1E1C; --ink-muted: #545B57;
+    --brand: #14443D; --brand-tint: #D8E8E4; --accent: #F2B705; --accent-ink: #2A2100;
+    --line: #D6D8D2; --danger: #B23A2A; --on-brand-muted: #C7DAD5;
+    --font-display: "Rubik", "Arial Hebrew", Arial, sans-serif;
+    --font-sans: "Assistant", "Arial Hebrew", Arial, sans-serif;
+  }
+  /* מוטיב פסי הגאנט: פסים מדורגים בפינת הגיבור */
+  .gantt { position: absolute; left: 24px; bottom: 24px; display: grid; gap: 10px; opacity: .9; pointer-events: none; }
+  .gantt span { display: block; height: 12px; border-radius: 4px; background: rgba(242,240,235,.22); }
+  .gantt span.hot { background: var(--accent); }
+  @media (max-width: 860px) { .gantt { display: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/mimadey/">ממדי העתיד</a>
+    <a class="tel" href="tel:+97285550300">08-555-0300</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="gantt" aria-hidden="true">
+      <span style="width:90px;margin-right:0"></span>
+      <span style="width:120px;margin-right:60px"></span>
+      <span class="hot" style="width:150px;margin-right:140px"></span>
+      <span style="width:80px;margin-right:140px"></span>
+    </div>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">שיפוצים · מטבחים · חדרי רחצה · ממ״ד · ממ״ד יביל</p>
+        <h1>שיפוץ עם לוח זמנים שאפשר לסמוך עליו</h1>
+        <p class="lead">כל עבודה מתוכננת כרשת: מה חייב לחכות למה, ומה אפשר לעשות במקביל. ככה אתם יודעים מראש מתי נכנסים הביתה.</p>
+        <ul class="points">
+          <li>מנהל עבודה אחד לכל הפרויקט, וכל הקבלנים תחתיו</li>
+          <li>לוח זמנים מלא כבר בפגישת התכנון</li>
+          <li>30 יום של טיפול בליקויים אחרי המסירה</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>פגישת תכנון ללא עלות</h2>
+        <p class="sub">ספרו לנו מה בונים, ונחזור עם מועד.</p>
+        <form data-business="mimadey" data-thanks="קיבלנו. מנהלת הפרויקטים שלנו תחזור אליכם לתיאום פגישת תכנון.">
+          <div class="row">
+            <label>שם מלא<input name="name" required autocomplete="name"></label>
+            <label>טלפון<input name="phone" type="tel" required autocomplete="tel" placeholder="050-0000000"></label>
+          </div>
+          <div class="row">
+            <label>עיר<input name="city" required autocomplete="address-level2"></label>
+            <label>אימייל <span class="opt">(לא חובה)</span><input name="email" type="email" autocomplete="email"></label>
+          </div>
+          <fieldset>
+            <legend>מה בונים?</legend>
+            <div class="chips">
+              <label><input type="radio" name="job_type" value="שיפוץ דירה מלא" required>שיפוץ דירה מלא</label>
+              <label><input type="radio" name="job_type" value="מטבח">מטבח</label>
+              <label><input type="radio" name="job_type" value="חדר רחצה">חדר רחצה</label>
+              <label><input type="radio" name="job_type" value="בניית ממ״ד">בניית ממ״ד</label>
+              <label><input type="radio" name="job_type" value="ממ״ד יביל">ממ״ד יביל</label>
+            </div>
+          </fieldset>
+          <label>מתי תרצו להתחיל?
+            <select name="timing" required>
+              <option value="">בחרו…</option>
+              <option>בחודש הקרוב</option><option>בעוד חודש עד שלושה חודשים</option><option>בעוד יותר משלושה חודשים</option><option>רק בודקים</option>
+            </select>
+          </label>
+          <label>ספרו בקצרה על העבודה <span class="opt">(לא חובה)</span><textarea name="description" placeholder="גודל הדירה, מה רוצים לשנות, יש כבר תוכנית?"></textarea></label>
+          <div class="hp" aria-hidden="true"><label>אתר<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">קבעו לי פגישת תכנון</button>
+          <p class="status" role="status" aria-live="polite"></p>
+          <p class="legal">בשליחה אתם מאשרים שניצור איתכם קשר בנוגע לפנייה.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>מה אנחנו בונים</h2>
+      <div class="grid3">
+        <div class="tile"><h3>שיפוץ דירה מלא</h3><p>מהריסה ועד מסירה, כשאינסטלציה, חשמל ומשקופים רצים במקביל.</p></div>
+        <div class="tile"><h3>מטבחים וחדרי רחצה</h3><p>פירוק, תשתיות, חיפוי והתקנה — בשבועות, לא בחודשים.</p></div>
+        <div class="tile"><h3>ממ״ד וממ״ד יביל</h3><p>מההיתר ועד האישור, או ממ״ד מהמפעל שמוצב במנוף.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><span class="demo">עסק בדיוני.</span> דף הדגמה לקורס A638 — אין להשאיר כאן פרטים אמיתיים. הלידים נשלחים לתרחיש ב-Make ומשם ל-Asana.</p>
+  </div>
+</footer>
+<script src="/assets/form.js" defer></script>
+</body>
+</html>
