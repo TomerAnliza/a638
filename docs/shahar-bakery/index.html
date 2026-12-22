@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=chat-2">
 </head>
 <body>
   <a class="skip" href="#service">דילוג לשירות לקוחות</a>
@@ -36,30 +36,34 @@
         </div>
       </div>
       <aside class="service" id="service" aria-labelledby="chat-title">
-        <div class="chat-heading"><div class="chat-mark" aria-hidden="true">ש.</div><div><span class="eyebrow">אנחנו כאן בשבילכם</span><h2 id="chat-title">בואו נדבר רגע.</h2></div><span class="status-dot" aria-hidden="true"></span></div>
-        <p class="chat-intro">היה טעים? משהו לא היה כמו שציפיתם?<br>נשמח לשמוע. כל פנייה חשובה לנו.</p>
-        <div class="mode" id="mode-label" role="status">בודקים חיבור לשירות הלקוחות…</div>
-        <div class="conversation" id="conversation" role="log" aria-label="השיחה עם המאפייה" aria-live="polite">
-          <div class="bubble assistant"><span class="bubble-author">הצוות של שחר</span>היי, טוב שבאתם ☀<br>איך היה הביקור שלכם במאפייה?</div>
+        <div class="chat-heading">
+          <div class="chat-mark" aria-hidden="true">ש.</div>
+          <div><h2 id="chat-title">מדברים עם שחר</h2><p class="chat-presence" id="chat-status" role="status">עוזר השירות של המאפייה</p></div>
+          <span class="chat-badge">כאן להקשיב</span>
         </div>
-        <form id="chat-form">
+        <details class="contact-details" id="customer-details" open>
+          <summary><span id="identity-summary">נעים להכיר. איך נוכל לחזור אליכם?</span><span class="details-chevron" aria-hidden="true">⌄</span></summary>
           <div class="identity">
-            <label>איך קוראים לכם?<input id="name" name="name" autocomplete="name" placeholder="למשל, נועה" required maxlength="80"></label>
-            <label>כתובת דוא״ל<input id="email" name="email" type="email" dir="ltr" autocomplete="email" placeholder="noa@example.com" required maxlength="254"></label>
+            <label>השם שלכם<input id="name" name="name" form="chat-form" autocomplete="name" placeholder="שם מלא" required maxlength="80"></label>
+            <label>כתובת דוא״ל<input id="email" name="email" form="chat-form" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
           </div>
-          <label for="message" class="message-label">מה תרצו לספר לנו?</label>
-          <textarea id="message" name="message" rows="3" maxlength="2000" required placeholder="קניתי אצלכם הבוקר ורציתי לומר..."></textarea>
-          <div class="composer-meta"><span id="counter">עד 2,000 תווים</span><span>הפרטים משמשים לטיפול בפנייה</span></div>
-          <p id="error" class="error" role="alert" hidden></p>
-          <button class="button send" id="send" type="submit">שליחת פנייה <span aria-hidden="true">↖</span></button>
-          <p class="privacy">מזהה לקוח נשמר בדפדפן ונשלח עם השם, הדוא״ל והפנייה ל־Make. רענון מנקה את תצוגת השיחה בלבד.</p>
-        </form>
-        <div class="examples"><span>רוצים לנסות?</span><button type="button" data-example="thanks">משהו טוב לומר ☀</button><button type="button" data-example="complaint">משהו לשפר ↗</button></div>
-        <details class="behind"><summary>מאחורי הקלעים · ניתוב הפנייה <span aria-hidden="true">+</span></summary>
-          <p>הפנייה נשלחת לתרחיש ב־Make. הסוכן בוחר בין מייל תודה לבין רישום תלונה בטבלה.</p>
-          <ol class="flow"><li>פניית לקוח</li><li>בחירת מסלול</li><li>מייל תודה או רישום תלונה</li></ol>
-          <div id="result" aria-live="polite"><p class="empty">שלחו פנייה כדי לראות לאיזה מסלול היא נותבה.</p></div>
         </details>
+        <div class="conversation" id="conversation" role="log" aria-label="השיחה עם המאפייה" aria-live="polite" aria-relevant="additions text" tabindex="0">
+          <div class="chat-day">היום</div>
+          <div class="bubble assistant"><span class="bubble-author">שחר · עוזר השירות</span><p class="bubble-text">היי, טוב שבאתם ☀
+היה טעים? משהו לא היה כמו שציפיתם?
+אנחנו כאן. מה תרצו לספר לנו?</p></div>
+        </div>
+        <form id="chat-form" class="chat-composer">
+          <p id="error" class="error" role="alert" hidden></p>
+          <div class="composer-row">
+            <label class="sr-only" for="message">ההודעה שלכם</label>
+            <textarea id="message" name="message" rows="1" maxlength="2000" required placeholder="כותבים כאן הודעה…"></textarea>
+            <button class="send" id="send" type="submit" aria-label="שליחת הודעה" title="שליחת הודעה"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 4-7 16-3-7-7-3 17-6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m10 13 10-9" stroke="currentColor" stroke-width="1.7"/></svg></button>
+          </div>
+          <div class="composer-meta"><span>כאן בשבילכם, גם אחרי הביס האחרון.</span><span id="counter" aria-label="מספר התווים בהודעה" dir="ltr">0 / 2,000</span></div>
+        </form>
+        <details class="chat-privacy"><summary>הפרטיות שלכם</summary><p class="privacy">מזהה לקוח נשמר בדפדפן. פרטי הקשר וההודעות מועברים לשירות הלקוחות לצורך טיפול בפנייה.</p></details>
       </aside>
     </section>
     <section class="bakes wrap" id="bakes" aria-labelledby="bakes-title">
@@ -73,7 +77,7 @@
     <section class="about wrap" id="about"><span class="sun" aria-hidden="true">☀</span><div><span class="eyebrow">נעים להכיר, אנחנו שחר</span><h2>מאפייה קטנה.<br>מקום גדול בלב.</h2></div><p>אנחנו מאמינים שלא צריך הרבה כדי לעשות יום טוב. חומרי גלם טובים, ידיים שעובדות בסבלנות ואנשים שאכפת להם.<br><br>ואם משהו היה פחות טוב? ספרו לנו. גם להקשיב זו מלאכה שאנחנו לוקחים ברצינות.</p><a href="#service" class="text-link">מדברים עם שחר <span aria-hidden="true">↖</span></a></section>
   </main>
   <footer class="wrap"><span><strong>מאפיית שחר.</strong> שיהיה לכם יום טעים.</span><small>עסק פיקטיבי לצורכי לימוד · אין הזמנות או רכישות באתר</small><a href="#service">לצ׳אט השירות ↑</a></footer>
-  <script type="module" src="./app.js?v=customer-id-1"></script>
+  <script type="module" src="./app.js?v=chat-2"></script>
 </body>
 </html>
 

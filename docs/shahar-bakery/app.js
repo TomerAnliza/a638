@@ -1,104 +1,85 @@
 import { getCustomerIdentity } from './customer-id.js';
+
 const API_BASE = 'https://shahar-api.31.97.32.188.sslip.io';
-async function request(path        , data          ) {
-  const response = await fetch(API_BASE + path, {
-    method: data === undefined ? 'GET' : 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: data === undefined ? undefined : JSON.stringify(data),
-    signal: AbortSignal.timeout(25000)
-  });
-  if (!response.ok) throw new Error('Request failed');
-  return { data: await response.json() };
-}
-const api = { get: (path        ) => request(path), post: request };
-
-                 
-                        
-                                                         
-                
-                                                                                                                                                   
- 
-const form = document.querySelector                 ('#chat-form') ;
-const nameInput = document.querySelector                  ('#name') ;
-const emailInput = document.querySelector                  ('#email') ;
-const messageInput = document.querySelector                     ('#message') ;
-const send = document.querySelector                   ('#send') ;
-const errors = document.querySelector                      ('#error') ;
-const conversation = document.querySelector                ('#conversation') ;
-const result = document.querySelector                ('#result') ;
-const modeLabel = document.querySelector                ('#mode-label') ;
-const behind = document.querySelector                    ('.behind') ;
+const form = document.querySelector('#chat-form');
+const nameInput = document.querySelector('#name');
+const emailInput = document.querySelector('#email');
+const messageInput = document.querySelector('#message');
+const send = document.querySelector('#send');
+const errors = document.querySelector('#error');
+const conversation = document.querySelector('#conversation');
+const contactDetails = document.querySelector('#customer-details');
+const status = document.querySelector('#chat-status');
 let busy = false;
-let configured = true;
-send.disabled = true;
-let pendingId                = null;
-let pendingPayload = '';
-const identity = getCustomerIdentity();
-const privacyNotice = identity.persistent
-  ? 'מזהה לקוח נשמר בדפדפן ונשלח עם השם, הדוא״ל והפנייה ל־Make. רענון מנקה את תצוגת השיחה בלבד.'
-  : 'שמירה בדפדפן חסומה: מזהה הלקוח זמני ללשונית זו. השם, הדוא״ל והפנייה נשלחים ל־Make.';
-document.querySelector('.privacy') .textContent = privacyNotice;
+let pending = null;
 
-function bubble(text        , kind                      ) {
-  const node = document.createElement('div');
-  node.className = 'bubble ' + kind;
-  node.textContent = text;
-  conversation.append(node);
+const identity = getCustomerIdentity();
+document.querySelector('.privacy').textContent = identity.persistent
+  ? 'מזהה לקוח נשמר בדפדפן כדי לזהות פניות חוזרות. פרטי הקשר וההודעות מועברים לשירות הלקוחות לצורך טיפול בפנייה. רענון העמוד מנקה את תצוגת השיחה בלבד.'
+  : 'שמירת נתונים בדפדפן חסומה, ולכן המזהה זמני ללשונית זו. פרטי הקשר וההודעות מועברים לשירות הלקוחות לצורך טיפול בפנייה.';
+
+function scrollToLatest() {
   conversation.scrollTop = conversation.scrollHeight;
 }
 
-function showReceipt(response       ) {
-  result.replaceChildren();
-  const card = document.createElement('section');
-  card.className = 'receipt';
-  const heading = document.createElement('h3');
-  heading.textContent = response.mode === 'live' ? 'תשובת התרחיש' :
-    response.route === 'thanks' ? 'הדמיית מייל תודה' :
-    response.route === 'complaint' ? 'הדמיית שורת תלונה' : 'נדרש בירור נוסף';
-  card.append(heading);
-  if (response.action) {
-    const labels                         = {
-      tool: 'הכלי', recipient: 'לכבוד', subject: 'נושא', body: 'תוכן המייל',
-      name: 'שם הלקוח', email: 'דוא״ל', message: 'תוכן הפנייה', status: 'סטטוס'
-    };
-    const dl = document.createElement('dl');
-    Object.entries(response.action).forEach(([key, value]) => {
-      if (!labels[key] || typeof value !== 'string') return;
-      const dt = document.createElement('dt');
-      const dd = document.createElement('dd');
-      dt.textContent = labels[key];
-      dd.textContent = value;
-      if (['recipient', 'email', 'tool'].includes(key)) dd.dir = 'auto';
-      dl.append(dt, dd);
-    });
-    card.append(dl);
-  } else {
-    const text = document.createElement('p');
-    text.textContent = response.reply;
-    card.append(text);
+function bubble(text, kind) {
+  const node = document.createElement('div');
+  node.className = 'bubble ' + kind;
+  if (kind === 'assistant') {
+    const author = document.createElement('span');
+    author.className = 'bubble-author';
+    author.textContent = 'שחר · עוזר השירות';
+    node.append(author);
   }
-  const note = document.createElement('p');
-  note.textContent = response.mode === 'demo' ? 'הדמיה בלבד — לא נשלח מייל ולא נכתבה שורה בטבלה.' : 'התרחיש אישר קבלת הפנייה. אישור קבלה אינו אישור שנשלח מייל או שנרשמה שורה.';
-  card.append(note);
-  result.append(card);
-  behind.open = true;
+  const content = document.createElement('p');
+  content.className = 'bubble-text';
+  content.dir = 'auto';
+  content.textContent = text;
+  node.append(content);
+  const meta = document.createElement('div');
+  meta.className = 'bubble-meta';
+  const state = document.createElement('span');
+  const time = document.createElement('time');
+  time.dateTime = new Date().toISOString();
+  time.textContent = new Intl.DateTimeFormat('he-IL', { hour: '2-digit', minute: '2-digit' }).format(new Date());
+  meta.append(state, time);
+  node.append(meta);
+  conversation.append(node);
+  scrollToLatest();
+  return { node, state };
 }
 
-document.querySelectorAll                   ('[data-example]').forEach(button => {
-  button.addEventListener('click', () => {
-    if (busy) return;
-    if (!nameInput.value.trim()) nameInput.value = 'נועה';
-    if (!emailInput.value.trim()) emailInput.value = 'noa@example.com';
-    messageInput.value = button.dataset.example === 'thanks'
-      ? 'תודה רבה על השירות המצוין! הקרואסונים היו נהדרים והצוות היה מקסים.'
-      : 'קניתי הבוקר לחם מחמצת, ולצערי הוא היה יבש וקשה. התאכזבתי מאוד.';
-    messageInput.dispatchEvent(new Event('input'));
-    messageInput.focus();
-  });
+function typingIndicator() {
+  const node = document.createElement('div');
+  node.className = 'bubble assistant typing';
+  const label = document.createElement('span');
+  label.className = 'bubble-author';
+  label.textContent = 'ממתינים לתשובה משחר…';
+  const dots = document.createElement('span');
+  dots.className = 'typing-dots';
+  dots.setAttribute('aria-hidden', 'true');
+  dots.append(...Array.from({ length: 3 }, () => document.createElement('i')));
+  node.append(label, dots);
+  conversation.append(node);
+  scrollToLatest();
+  return node;
+}
+
+function resizeComposer() {
+  messageInput.style.height = 'auto';
+  messageInput.style.height = Math.min(messageInput.scrollHeight, 130) + 'px';
+  document.querySelector('#counter').textContent = messageInput.value.length.toLocaleString('en-US') + ' / 2,000';
+}
+messageInput.addEventListener('input', resizeComposer);
+messageInput.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
+    event.preventDefault();
+    if (!busy) form.requestSubmit();
+  }
 });
-messageInput.addEventListener('input', () => {
-  document.querySelector('#counter') .textContent = messageInput.value.length + ' / 2,000';
-});
+for (const field of [nameInput, emailInput]) {
+  field.addEventListener('invalid', () => { contactDetails.open = true; });
+}
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
@@ -112,54 +93,57 @@ form.addEventListener('submit', async event => {
     message: messageInput.value.trim()
   };
   if (!payload.name || !payload.message) {
-    errors.textContent = 'נא למלא שם ופנייה שאינם ריקים.';
+    errors.textContent = 'נא למלא שם ולכתוב הודעה לפני השליחה.';
     errors.hidden = false;
+    if (!payload.name) { contactDetails.open = true; nameInput.focus(); }
+    else messageInput.focus();
     return;
   }
   const fingerprint = JSON.stringify(payload);
-  if (pendingPayload !== fingerprint || !pendingId) {
-    pendingPayload = fingerprint;
-    pendingId = crypto.randomUUID();
+  if (!pending || pending.fingerprint !== fingerprint) {
+    pending = { fingerprint, requestId: crypto.randomUUID(), bubble: bubble(payload.message, 'user') };
   }
+  const outgoing = pending;
+  outgoing.bubble.node.classList.remove('failed');
+  outgoing.bubble.state.textContent = 'נשלחת…';
   busy = true;
   send.disabled = true;
-  send.textContent = 'שולחים את הפנייה…';
+  for (const field of [messageInput, nameInput, emailInput]) field.readOnly = true;
+  contactDetails.open = false;
+  document.querySelector('#identity-summary').textContent = payload.name + ' · פרטי הקשר שלכם';
+  messageInput.value = '';
+  resizeComposer();
+  status.textContent = 'ההודעה בדרך, ממתינים לתשובה…';
+  const typing = typingIndicator();
   try {
-    const { data } = await api.post('/api/chat', { ...payload, requestId: pendingId, source: 'shahar-bakery' });
-    const response = data         ;
-    if (!response || typeof response.reply !== 'string') throw new Error('invalid response');
-    bubble(payload.message, 'user');
-    bubble(response.reply, 'assistant');
-    showReceipt(response);
-    messageInput.value = '';
-    messageInput.dispatchEvent(new Event('input'));
-    pendingId = null;
-    pendingPayload = '';
+    const response = await fetch(API_BASE + '/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...payload, requestId: outgoing.requestId, source: 'shahar-bakery' }),
+      signal: AbortSignal.timeout(60000)
+    });
+    if (!response.ok) throw new Error('Request failed');
+    const data = await response.json();
+    if (!data || typeof data.reply !== 'string' || !data.reply.trim()) throw new Error('Invalid reply');
+    typing.remove();
+    outgoing.bubble.state.textContent = 'נשלחה ✓';
+    bubble(data.reply, data.hasReply === false ? 'system' : 'assistant');
+    pending = null;
+    status.textContent = 'עוזר השירות של המאפייה';
   } catch {
-    errors.textContent = configured
-      ? 'לא התקבל אישור מהתרחיש. ייתכן שהפנייה כבר התקבלה; לפני ניסיון נוסף כדאי לבדוק את היסטוריית הריצות ב־Make. ההודעה נשארה כאן.'
-      : 'לא הצלחנו לעבד את הפנייה כרגע. ההודעה נשארה כאן — אפשר לנסות שוב.';
+    typing.remove();
+    outgoing.bubble.node.classList.add('failed');
+    outgoing.bubble.state.textContent = 'לא התקבל אישור';
+    messageInput.value = payload.message;
+    resizeComposer();
+    errors.textContent = 'לא התקבלה תשובה כרגע. ייתכן שההודעה כבר הגיעה. הטקסט נשמר כאן; לחיצה נוספת על שליחה תנסה לקבל אישור לאותה הודעה.';
     errors.hidden = false;
+    status.textContent = 'החיבור התעכב. אפשר לנסות שוב.';
+    scrollToLatest();
   } finally {
     busy = false;
     send.disabled = false;
-    send.innerHTML = 'שליחת פנייה <span aria-hidden="true">↖</span>';
+    for (const field of [messageInput, nameInput, emailInput]) field.readOnly = false;
+    messageInput.focus({ preventScroll: true });
   }
 });
-
-async function loadMode() {
-  try {
-    const { data } = await api.get('/api/config');
-    configured = data.mode === 'live';
-    send.disabled = !configured;
-    if (configured) {
-      modeLabel.textContent = 'מחובר לתרחיש ב־Make · הפניות נשלחות לטיפול';
-      document.querySelector('.behind > p') .textContent = 'הפנייה נשלחת לתרחיש ב־Make, שבו הסוכן בוחר בין מייל תודה לבין רישום תלונה בטבלה.';
-      document.querySelector('.privacy') .textContent = privacyNotice;
-    }
-  } catch {
-    modeLabel.textContent = 'לא ניתן לבדוק את מצב החיבור. נסו לרענן את העמוד.';
-    send.disabled = true;
-  }
-}
-void loadMode();
