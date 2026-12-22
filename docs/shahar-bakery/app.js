@@ -1,3 +1,4 @@
+import { getCustomerIdentity } from './customer-id.js';
 const API_BASE = 'https://shahar-api.31.97.32.188.sslip.io';
 async function request(path        , data          ) {
   const response = await fetch(API_BASE + path, {
@@ -32,6 +33,11 @@ let configured = true;
 send.disabled = true;
 let pendingId                = null;
 let pendingPayload = '';
+const identity = getCustomerIdentity();
+const privacyNotice = identity.persistent
+  ? 'מזהה לקוח נשמר בדפדפן ונשלח עם השם, הדוא״ל והפנייה ל־Make. רענון מנקה את תצוגת השיחה בלבד.'
+  : 'שמירה בדפדפן חסומה: מזהה הלקוח זמני ללשונית זו. השם, הדוא״ל והפנייה נשלחים ל־Make.';
+document.querySelector('.privacy') .textContent = privacyNotice;
 
 function bubble(text        , kind                      ) {
   const node = document.createElement('div');
@@ -100,6 +106,7 @@ form.addEventListener('submit', async event => {
   errors.hidden = true;
   if (!form.reportValidity()) return;
   const payload = {
+    customerId: getCustomerIdentity().id,
     name: nameInput.value.trim(),
     email: emailInput.value.trim(),
     message: messageInput.value.trim()
@@ -148,7 +155,7 @@ async function loadMode() {
     if (configured) {
       modeLabel.textContent = 'מחובר לתרחיש ב־Make · הפניות נשלחות לטיפול';
       document.querySelector('.behind > p') .textContent = 'הפנייה נשלחת לתרחיש ב־Make, שבו הסוכן בוחר בין מייל תודה לבין רישום תלונה בטבלה.';
-      document.querySelector('.privacy') .textContent = 'השם, הדוא״ל ותוכן הפנייה יועברו לתרחיש השירות ב־Make.';
+      document.querySelector('.privacy') .textContent = privacyNotice;
     }
   } catch {
     modeLabel.textContent = 'לא ניתן לבדוק את מצב החיבור. נסו לרענן את העמוד.';
