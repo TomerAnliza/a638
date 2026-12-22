@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1e7">
+  <meta name="description" content="מאפיית שחר — מאפים, לחמים ואנשים. אתר פיקטיבי להדגמת שירות לקוחות.">
+  <title>מאפיית שחר — בוקר טוב מתחיל כאן</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#service">דילוג לשירות לקוחות</a>
+  <div class="notice">מאפייה פיקטיבית · אתר לתרגול שירות לקוחות · נא להשתמש בפרטים לדוגמה</div>
+  <header class="header wrap">
+    <a href="#" class="brand" aria-label="מאפיית שחר — ראש העמוד">
+      <span class="sun" aria-hidden="true">☀</span>
+      <span><strong>שחר<span class="brand-dot">.</span></strong><small>מאפייה של בוקר</small></span>
+    </a>
+    <nav aria-label="ניווט ראשי"><a href="#bakes">מה בתנור</a><a href="#about">קצת עלינו</a></nav>
+    <a class="header-link" href="#service">יש לכם משהו לספר? <span aria-hidden="true">↙</span></a>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> קמח. מים. קצת סבלנות. הרבה אהבה.</div>
+        <h1>יש בקרים<br>שמתחילים<br><em>בריח של בית.</em></h1>
+        <p>לחם עם אופי, קרואסון שמתפצפץ וחיוך קטן על הדרך.<br>אנחנו שחר. אופים רגעים טובים, בכל בוקר מחדש.</p>
+        <div class="hero-actions"><a class="button" href="#bakes">מה יצא היום מהתנור <span aria-hidden="true">↙</span></a><span class="handwritten">טרי. פשוט. מכל הלב.</span></div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85" alt="לחמים כפריים עם קרום זהוב" fetchpriority="high">
+          <div class="photo-label">הדברים הטובים<br><strong>צריכים זמן.</strong></div>
+          <span class="photo-caption">מהתנור שלנו, אל הבוקר שלכם.</span>
+        </div>
+      </div>
+      <aside class="service" id="service" aria-labelledby="chat-title">
+        <div class="chat-heading"><div class="chat-mark" aria-hidden="true">ש.</div><div><span class="eyebrow">אנחנו כאן בשבילכם</span><h2 id="chat-title">בואו נדבר רגע.</h2></div><span class="status-dot" aria-hidden="true"></span></div>
+        <p class="chat-intro">היה טעים? משהו לא היה כמו שציפיתם?<br>נשמח לשמוע. כל פנייה חשובה לנו.</p>
+        <div class="mode" id="mode-label" role="status">בודקים חיבור לשירות הלקוחות…</div>
+        <div class="conversation" id="conversation" role="log" aria-label="השיחה עם המאפייה" aria-live="polite">
+          <div class="bubble assistant"><span class="bubble-author">הצוות של שחר</span>היי, טוב שבאתם ☀<br>איך היה הביקור שלכם במאפייה?</div>
+        </div>
+        <form id="chat-form">
+          <div class="identity">
+            <label>איך קוראים לכם?<input id="name" name="name" autocomplete="name" placeholder="למשל, נועה" required maxlength="80"></label>
+            <label>כתובת דוא״ל<input id="email" name="email" type="email" dir="ltr" autocomplete="email" placeholder="noa@example.com" required maxlength="254"></label>
+          </div>
+          <label for="message" class="message-label">מה תרצו לספר לנו?</label>
+          <textarea id="message" name="message" rows="3" maxlength="2000" required placeholder="קניתי אצלכם הבוקר ורציתי לומר..."></textarea>
+          <div class="composer-meta"><span id="counter">עד 2,000 תווים</span><span>הפרטים משמשים לטיפול בפנייה</span></div>
+          <p id="error" class="error" role="alert" hidden></p>
+          <button class="button send" id="send" type="submit">שליחת פנייה <span aria-hidden="true">↖</span></button>
+          <p class="privacy">השם, הדוא״ל ותוכן הפנייה מועברים ל־Make לצורך טיפול. רענון העמוד מאפס את תצוגת השיחה בלבד.</p>
+        </form>
+        <div class="examples"><span>רוצים לנסות?</span><button type="button" data-example="thanks">משהו טוב לומר ☀</button><button type="button" data-example="complaint">משהו לשפר ↗</button></div>
+        <details class="behind"><summary>מאחורי הקלעים · ניתוב הפנייה <span aria-hidden="true">+</span></summary>
+          <p>הפנייה נשלחת לתרחיש ב־Make. הסוכן בוחר בין מייל תודה לבין רישום תלונה בטבלה.</p>
+          <ol class="flow"><li>פניית לקוח</li><li>בחירת מסלול</li><li>מייל תודה או רישום תלונה</li></ol>
+          <div id="result" aria-live="polite"><p class="empty">שלחו פנייה כדי לראות לאיזה מסלול היא נותבה.</p></div>
+        </details>
+      </aside>
+    </section>
+    <section class="bakes wrap" id="bakes" aria-labelledby="bakes-title">
+      <div class="section-head"><div><span class="eyebrow">דברים קטנים. אושר גדול.</span><h2 id="bakes-title">הטובים של הבוקר</h2></div><p>שלושה דברים שתמיד ישמחו אותנו.<br>ואולי גם אתכם.</p></div>
+      <div class="products">
+        <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="לחם מחמצת כפרי" loading="lazy"><span>קראסט של אושר</span></div><div class="product-title"><h3>לחם מחמצת</h3><span>01</span></div><p>תסיסה איטית, קרום פריך ולב רך. לחם שנותן לבוקר קצב אחר.</p></article>
+        <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="קרואסונים זהובים" loading="lazy"><span>שכבות של בוקר טוב</span></div><div class="product-title"><h3>קרואסון חמאה</h3><span>02</span></div><p>זהוב מבחוץ, אוורירי מבפנים. בדיוק מה שהקפה שלכם חיפש.</p></article>
+        <article class="product"><div class="product-image"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80" alt="עוגיות שוקולד ביתיות" loading="lazy"><span>עוד אחת, ודי</span></div><div class="product-title"><h3>עוגיות שוקולד</h3><span>03</span></div><p>קצוות פריכים, מרכז רך ושוקולד בכל ביס. כדאי לקחת גם למישהו שאוהבים.</p></article>
+      </div>
+    </section>
+    <section class="about wrap" id="about"><span class="sun" aria-hidden="true">☀</span><div><span class="eyebrow">נעים להכיר, אנחנו שחר</span><h2>מאפייה קטנה.<br>מקום גדול בלב.</h2></div><p>אנחנו מאמינים שלא צריך הרבה כדי לעשות יום טוב. חומרי גלם טובים, ידיים שעובדות בסבלנות ואנשים שאכפת להם.<br><br>ואם משהו היה פחות טוב? ספרו לנו. גם להקשיב זו מלאכה שאנחנו לוקחים ברצינות.</p><a href="#service" class="text-link">מדברים עם שחר <span aria-hidden="true">↖</span></a></section>
+  </main>
+  <footer class="wrap"><span><strong>מאפיית שחר.</strong> שיהיה לכם יום טעים.</span><small>עסק פיקטיבי לצורכי לימוד · אין הזמנות או רכישות באתר</small><a href="#service">לצ׳אט השירות ↑</a></footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+
