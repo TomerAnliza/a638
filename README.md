@@ -6,6 +6,11 @@
 
 [כל תאריכי השיעורים — צילום המרצה ושיתוף המסך](RECORDINGS.md).
 
+## קישורי GitHub
+
+- מאגר הקורס: https://github.com/TomerAnliza/a638
+- הפרופיל של תומר: https://github.com/TomerAnliza
+
 ## הורדת הסרטונים
 
 הורד את הסרטונים מהגיטהאב:
